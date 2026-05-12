@@ -1,0 +1,1001 @@
+NIM,Nama,Fakultas,Prodi,Tahun_Masuk,IPK,MK_Gagal,SKS_Lulus,Status_Skripsi,Jml_Bimbingan,Bulan_Lulus,Ontime,Warning_Kaprodi
+2020100000,Rendi Maharani,FST,Biologi,2020,2.28,5,140,Sempro,8,67,0,0
+2020100001,Irfan Firmansyah,FST,Kimia,2020,3.87,2,149,Semhas,14,41,1,0
+2021100002,Zahra Wijaya,FEBI,Akuntansi Syariah,2021,2.32,4,140,Sempro,2,60,0,0
+2019100003,Bayu Santoso,FEBI,Akuntansi Syariah,2019,3.43,0,146,Skripsi Selesai,19,47,1,0
+2021100004,Dewi Cahyani,FITK,PGMI,2021,2.35,6,134,Sempro,4,60,0,0
+2020100005,Rina Suryadi,FITK,PGMI,2020,2.7,5,138,Sempro,8,69,1,0
+2018100006,Salma Nugroho,FST,Kimia,2018,3.95,1,145,Skripsi Selesai,19,40,1,0
+2019100007,Hendra Ramadhan,FST,Kimia,2019,3.68,2,147,Semhas,16,43,1,0
+2018100008,Sari Syahputra,FEBI,Perbankan Syariah,2018,2.26,1,123,Belum,3,56,0,0
+2021100009,Nisa Permata,FST,Kimia,2021,3.52,1,147,Semhas,15,44,0,0
+2020100010,Bayu Safitri,FEBI,Perbankan Syariah,2020,2.67,2,123,Sempro,9,62,0,0
+2020100011,Muhammad Kusuma,FITK,PGMI,2020,3.96,0,148,Skripsi Selesai,11,46,1,0
+2018100012,Rina Puspita,FITK,PGMI,2018,3.97,0,144,Semhas,10,40,1,0
+2020100013,Fajar Handayani,FEBI,Akuntansi Syariah,2020,3.39,2,146,Skripsi Selesai,12,40,1,0
+2021100014,Amira Ramadhani,FST,Sistem Informasi,2021,3.16,5,129,Belum,8,57,0,0
+2021100015,Nur Syahputra,FEBI,Perbankan Syariah,2021,2.93,2,120,Belum,8,71,0,0
+2019100016,Wahyu Syahputra,FST,Kimia,2019,3.73,1,146,Semhas,12,40,1,0
+2020100017,Amira Gunawan,FST,Sistem Informasi,2020,3.71,0,148,Semhas,19,46,1,0
+2020100018,Muhammad Susanto,FST,Biologi,2020,3.04,2,145,Skripsi Selesai,19,43,1,0
+2018100019,Ahmad Fadillah,FEBI,Akuntansi Syariah,2018,3.9,0,147,Semhas,13,45,1,0
+2018100020,Irfan Pratama,FEBI,Akuntansi Syariah,2018,3.41,2,148,Skripsi Selesai,13,44,1,0
+2021100021,Arif Anggraini,FST,Sistem Informasi,2021,3.69,1,145,Semhas,18,44,0,0
+2019100022,Laila Permata,FST,Biologi,2019,3.22,1,149,Skripsi Selesai,19,46,1,0
+2021100023,Rendi Permata,FEBI,Akuntansi Syariah,2021,3.91,0,144,Skripsi Selesai,18,43,1,0
+2018100024,Lestari Wibowo,FITK,PGMI,2018,2.01,3,128,Sempro,6,49,0,0
+2020100025,Rina Handayani,FITK,PGMI,2020,3.24,2,149,Semhas,17,40,1,0
+2021100026,Ilham Nugroho,FEBI,Akuntansi Syariah,2021,3.97,1,145,Semhas,12,40,1,0
+2018100027,Hadi Utami,FEBI,Perbankan Syariah,2018,3.04,0,145,Semhas,11,43,1,0
+2019100028,Dewi Ramadhani,FST,Biologi,2019,3.35,0,146,Skripsi Selesai,11,44,1,0
+2021100029,Zahra Gunawan,FITK,PAI,2021,3.55,2,147,Skripsi Selesai,16,42,1,0
+2021100030,Mega Firmansyah,FEBI,Akuntansi Syariah,2021,3.73,0,147,Skripsi Selesai,11,45,1,0
+2019100031,Arif Saputra,FST,Sistem Informasi,2019,3.09,0,144,Skripsi Selesai,15,47,1,0
+2018100032,Irfan Utami,FST,Biologi,2018,2.49,4,138,Belum,11,51,0,0
+2020100033,Faisal Saputra,FST,Kimia,2020,3.65,0,144,Skripsi Selesai,17,47,1,0
+2020100034,Irfan Wijaya,FITK,PGMI,2020,2.21,4,144,Sempro,10,66,0,0
+2020100035,Irfan Gunawan,FST,Biologi,2020,3.7,2,147,Skripsi Selesai,19,47,1,0
+2018100036,Rizki Cahyani,FITK,PGMI,2018,3.26,0,149,Semhas,14,44,1,0
+2021100037,Wulan Anggraini,FST,Biologi,2021,2.51,3,138,Sempro,4,68,0,0
+2021100038,Ratna Ramadhan,FITK,PAI,2021,3.89,2,144,Skripsi Selesai,17,43,0,0
+2019100039,Agus Permata,FEBI,Akuntansi Syariah,2019,2.87,6,144,Belum,4,66,0,0
+2021100040,Sari Utami,FST,Kimia,2021,3.49,2,148,Skripsi Selesai,18,43,1,0
+2018100041,Bayu Saputra,FITK,PAI,2018,3.49,2,146,Skripsi Selesai,10,47,1,0
+2018100042,Nisa Permata,FST,Sistem Informasi,2018,3.51,1,149,Semhas,15,45,1,0
+2018100043,Siti Puspita,FST,Biologi,2018,3.91,2,145,Skripsi Selesai,14,45,1,0
+2018100044,Faisal Maulana,FST,Sistem Informasi,2018,3.49,0,147,Semhas,12,43,1,0
+2020100045,Ratna Prasetyo,FST,Biologi,2020,2.07,4,133,Judul ACC,6,54,0,0
+2020100046,Zahra Santoso,FITK,PAI,2020,3.43,5,136,Sempro,6,51,0,0
+2021100047,Putri Nugroho,FST,Kimia,2021,2.44,5,142,Judul ACC,2,51,0,0
+2021100048,Hadi Firmansyah,FST,Sistem Informasi,2021,3.39,1,145,Skripsi Selesai,12,47,0,0
+2019100049,Faisal Kusuma,FEBI,Akuntansi Syariah,2019,3.62,1,145,Semhas,19,41,1,0
+2019100050,Rendi Wibowo,FEBI,Perbankan Syariah,2019,3.05,3,141,Judul ACC,8,58,0,0
+2020100051,Salma Permata,FST,Sistem Informasi,2020,3.26,0,147,Skripsi Selesai,19,46,1,0
+2018100052,Aulia Wibowo,FITK,PAI,2018,2.29,6,135,Sempro,4,71,0,0
+2020100053,Arif Gunawan,FITK,PAI,2020,3.09,2,149,Semhas,12,40,1,0
+2019100054,Amira Firmansyah,FST,Kimia,2019,3.29,1,145,Skripsi Selesai,15,40,1,0
+2021100055,Ratna Wibowo,FST,Kimia,2021,3.3,2,147,Skripsi Selesai,14,40,1,0
+2021100056,Agus Pratama,FITK,PAI,2021,2.32,5,126,Sempro,5,54,1,0
+2018100057,Rizki Fadillah,FST,Sistem Informasi,2018,3.41,2,147,Semhas,11,43,1,0
+2019100058,Salma Prasetyo,FST,Sistem Informasi,2019,3.8,2,146,Semhas,19,46,1,0
+2019100059,Amira Pratama,FEBI,Akuntansi Syariah,2019,3.96,2,144,Semhas,14,40,0,0
+2019100060,Fitri Ramadhani,FST,Biologi,2019,2.66,6,141,Belum,10,56,0,0
+2018100061,Yoga Pratama,FST,Biologi,2018,3.95,2,148,Semhas,15,44,1,0
+2020100062,Budi Ramadhani,FEBI,Akuntansi Syariah,2020,3.57,2,148,Skripsi Selesai,15,40,1,0
+2018100063,Salma Permata,FEBI,Akuntansi Syariah,2018,3.05,0,149,Skripsi Selesai,13,44,1,0
+2021100064,Mega Ramadhani,FST,Kimia,2021,3.76,0,147,Semhas,10,45,1,0
+2019100065,Sari Pratama,FST,Sistem Informasi,2019,2.07,6,124,Sempro,5,50,0,0
+2021100066,Dian Utami,FEBI,Perbankan Syariah,2021,3.63,1,144,Semhas,17,44,1,0
+2018100067,Salma Hakim,FST,Biologi,2018,3.07,2,145,Semhas,10,43,1,0
+2021100068,Agus Syahputra,FST,Sistem Informasi,2021,3.2,4,137,Judul ACC,4,49,0,0
+2018100069,Ratna Firmansyah,FITK,PGMI,2018,3.23,4,122,Judul ACC,2,49,0,0
+2021100070,Nisa Nugroho,FITK,PGMI,2021,2.29,5,131,Judul ACC,3,67,0,0
+2019100071,Andi Syahputra,FEBI,Akuntansi Syariah,2019,2.11,5,129,Sempro,11,50,0,0
+2020100072,Wahyu Suryadi,FEBI,Akuntansi Syariah,2020,3.12,0,145,Skripsi Selesai,17,43,1,0
+2018100073,Mega Firmansyah,FEBI,Perbankan Syariah,2018,2.42,2,124,Judul ACC,10,51,1,0
+2018100074,Siti Kurniawan,FST,Kimia,2018,2.19,1,126,Belum,9,71,0,0
+2019100075,Putri Prasetyo,FST,Sistem Informasi,2019,3.24,2,148,Semhas,16,40,1,0
+2020100076,Arif Saputra,FST,Kimia,2020,3.9,1,147,Skripsi Selesai,18,45,1,0
+2018100077,Fitri Firmansyah,FEBI,Perbankan Syariah,2018,2.58,4,128,Sempro,4,60,0,0
+2018100078,Ayu Maulana,FITK,PAI,2018,3.95,2,145,Skripsi Selesai,14,44,1,0
+2020100079,Budi Puspita,FEBI,Akuntansi Syariah,2020,2.83,5,123,Belum,6,71,1,0
+2021100080,Laila Ramadhani,FST,Biologi,2021,2.14,2,126,Belum,11,53,1,0
+2020100081,Indah Laksono,FEBI,Akuntansi Syariah,2020,2.53,2,134,Judul ACC,10,58,0,0
+2019100082,Nisa Ramadhan,FITK,PAI,2019,2.15,7,133,Belum,9,58,0,0
+2018100083,Faisal Ramadhani,FITK,PAI,2018,3.06,5,124,Belum,7,67,0,0
+2021100084,Nisa Hidayat,FST,Sistem Informasi,2021,3.37,0,144,Semhas,13,43,1,0
+2019100085,Nur Permata,FST,Kimia,2019,2.72,4,141,Belum,8,58,0,0
+2019100086,Amira Kusuma,FITK,PGMI,2019,3.43,0,148,Semhas,11,43,1,0
+2019100087,Bayu Ramadhani,FEBI,Perbankan Syariah,2019,3.12,0,144,Skripsi Selesai,16,40,1,0
+2020100088,Hendra Fadillah,FEBI,Akuntansi Syariah,2020,3.96,2,147,Skripsi Selesai,10,40,1,0
+2021100089,Laila Prasetyo,FITK,PAI,2021,3.44,1,147,Semhas,14,47,1,0
+2019100090,Dian Utami,FST,Sistem Informasi,2019,3.38,4,122,Judul ACC,4,68,0,0
+2018100091,Irfan Ramadhani,FITK,PGMI,2018,3.63,1,144,Semhas,14,45,1,0
+2019100092,Irfan Hidayat,FEBI,Perbankan Syariah,2019,3.74,2,147,Semhas,19,47,1,0
+2021100093,Siti Hakim,FST,Sistem Informasi,2021,2.68,4,140,Sempro,9,52,0,1
+2019100094,Andi Permata,FITK,PAI,2019,3.23,0,144,Skripsi Selesai,13,47,1,0
+2020100095,Fajar Cahyani,FEBI,Akuntansi Syariah,2020,2.8,1,140,Belum,5,61,0,0
+2021100096,Dimas Ramadhan,FST,Sistem Informasi,2021,3.13,2,148,Semhas,15,41,1,0
+2020100097,Muhammad Suryadi,FEBI,Perbankan Syariah,2020,2.92,2,129,Belum,9,66,0,0
+2020100098,Wulan Puspita,FST,Sistem Informasi,2020,3.03,0,149,Skripsi Selesai,10,41,1,0
+2021100099,Budi Ramadhani,FITK,PGMI,2021,2.57,2,144,Belum,7,65,0,0
+2018100100,Bayu Handayani,FST,Sistem Informasi,2018,3.04,2,144,Skripsi Selesai,14,47,1,0
+2020100101,Andi Puspita,FST,Biologi,2020,3.22,7,124,Sempro,7,51,0,0
+2018100102,Hendra Nugroho,FST,Kimia,2018,3.73,1,145,Skripsi Selesai,12,40,1,0
+2018100103,Rina Ramadhani,FEBI,Akuntansi Syariah,2018,3.13,2,148,Semhas,13,45,1,0
+2018100104,Fajar Susanto,FST,Biologi,2018,2.93,4,127,Belum,8,50,0,0
+2019100105,Andi Safitri,FST,Sistem Informasi,2019,2.78,4,120,Belum,7,60,0,0
+2018100106,Ratna Firmansyah,FST,Biologi,2018,3.79,0,148,Skripsi Selesai,14,45,1,0
+2019100107,Ratna Ramadhan,FITK,PGMI,2019,3.35,4,121,Belum,7,66,0,0
+2019100108,Putri Maharani,FST,Biologi,2019,2.83,3,121,Judul ACC,5,54,0,0
+2018100109,Rendi Syahputra,FITK,PAI,2018,2.59,7,129,Belum,4,65,0,0
+2018100110,Aulia Saputra,FST,Kimia,2018,2.69,1,129,Sempro,2,68,1,0
+2021100111,Wahyu Laksono,FST,Kimia,2021,3.62,1,148,Skripsi Selesai,12,46,1,0
+2018100112,Eko Hidayat,FST,Biologi,2018,3.58,2,149,Semhas,17,43,1,0
+2021100113,Ahmad Ramadhani,FST,Sistem Informasi,2021,2.62,3,137,Judul ACC,11,67,0,0
+2020100114,Dewi Laksono,FEBI,Akuntansi Syariah,2020,2.52,2,141,Sempro,6,54,0,0
+2018100115,Dewi Safitri,FITK,PGMI,2018,3.36,1,145,Semhas,10,45,1,0
+2019100116,Rizki Handayani,FST,Biologi,2019,2.06,1,134,Judul ACC,10,70,0,0
+2020100117,Yoga Prasetyo,FEBI,Akuntansi Syariah,2020,3.16,0,144,Semhas,19,43,1,0
+2018100118,Siti Prasetyo,FST,Biologi,2018,3.6,2,149,Semhas,19,43,0,0
+2020100119,Fitri Safitri,FST,Biologi,2020,3.72,1,149,Semhas,17,42,1,0
+2020100120,Ratna Safitri,FST,Biologi,2020,3.27,3,134,Sempro,3,54,0,0
+2020100121,Hadi Maharani,FST,Sistem Informasi,2020,3.1,2,148,Semhas,19,46,1,0
+2018100122,Salma Susanto,FITK,PGMI,2018,2.13,6,131,Belum,10,65,0,0
+2018100123,Ayu Hidayat,FEBI,Akuntansi Syariah,2018,3.68,2,144,Semhas,11,46,1,0
+2021100124,Indah Kurniawan,FST,Kimia,2021,3.59,0,147,Skripsi Selesai,12,41,1,0
+2018100125,Ayu Puspita,FST,Sistem Informasi,2018,3.9,1,146,Semhas,17,42,0,0
+2018100126,Siti Prasetyo,FITK,PGMI,2018,3.93,0,149,Skripsi Selesai,14,45,1,0
+2019100127,Dewi Syahputra,FITK,PAI,2019,3.16,2,149,Semhas,17,46,1,0
+2018100128,Dian Safitri,FST,Biologi,2018,3.52,0,147,Semhas,17,46,1,0
+2019100129,Indah Nugroho,FST,Sistem Informasi,2019,3.97,2,149,Skripsi Selesai,15,40,1,0
+2019100130,Faisal Setiawan,FST,Biologi,2019,3.67,0,145,Skripsi Selesai,17,41,1,0
+2020100131,Amira Utami,FEBI,Akuntansi Syariah,2020,2.31,2,141,Belum,5,67,1,0
+2021100132,Putri Maharani,FEBI,Akuntansi Syariah,2021,3.24,2,144,Skripsi Selesai,19,45,0,0
+2021100133,Fitri Utami,FST,Kimia,2021,3.51,2,147,Skripsi Selesai,12,40,1,0
+2019100134,Ilham Safitri,FITK,PGMI,2019,3.13,2,145,Skripsi Selesai,11,44,1,0
+2021100135,Wulan Santoso,FST,Biologi,2021,2.38,5,128,Judul ACC,2,57,0,0
+2020100136,Zahra Safitri,FST,Kimia,2020,3.61,2,149,Skripsi Selesai,10,44,1,0
+2019100137,Wahyu Pratama,FEBI,Perbankan Syariah,2019,2.61,5,143,Belum,10,50,0,0
+2021100138,Mega Puspita,FEBI,Akuntansi Syariah,2021,3.93,1,147,Semhas,17,42,1,0
+2018100139,Mega Anggraini,FST,Biologi,2018,3.2,3,140,Judul ACC,6,53,1,0
+2020100140,Aulia Safitri,FITK,PGMI,2020,2.78,4,144,Sempro,11,66,0,0
+2021100141,Laila Safitri,FEBI,Akuntansi Syariah,2021,3.71,2,148,Skripsi Selesai,15,40,1,0
+2020100142,Nisa Nugroho,FEBI,Akuntansi Syariah,2020,3.58,0,144,Skripsi Selesai,16,41,0,0
+2019100143,Muhammad Wijaya,FITK,PAI,2019,3.23,2,146,Skripsi Selesai,15,45,0,0
+2020100144,Laila Puspita,FEBI,Perbankan Syariah,2020,2.5,4,134,Sempro,2,68,0,0
+2019100145,Rendi Safitri,FST,Kimia,2019,3.18,6,144,Judul ACC,2,53,1,0
+2020100146,Rendi Suryadi,FITK,PAI,2020,2.05,6,121,Sempro,11,53,0,0
+2020100147,Lestari Gunawan,FITK,PAI,2020,2.15,5,134,Sempro,5,61,1,0
+2021100148,Dian Permata,FST,Biologi,2021,2.75,5,134,Judul ACC,5,60,0,0
+2018100149,Aulia Kurniawan,FITK,PGMI,2018,2.96,3,123,Belum,5,59,0,0
+2020100150,Salma Utami,FITK,PAI,2020,3.18,1,149,Skripsi Selesai,15,47,1,0
+2020100151,Dian Pratama,FITK,PGMI,2020,3.95,1,148,Skripsi Selesai,17,45,1,0
+2019100152,Putri Prasetyo,FEBI,Akuntansi Syariah,2019,2.03,4,130,Belum,5,64,1,0
+2021100153,Agus Hakim,FST,Kimia,2021,2.03,7,129,Judul ACC,2,57,0,0
+2019100154,Wahyu Nugroho,FITK,PGMI,2019,3.1,0,149,Semhas,16,40,1,0
+2019100155,Bayu Utami,FEBI,Akuntansi Syariah,2019,3.17,1,144,Semhas,10,46,1,0
+2019100156,Fitri Handayani,FITK,PAI,2019,3.59,0,144,Semhas,14,40,1,0
+2019100157,Hadi Kurniawan,FST,Sistem Informasi,2019,2.01,1,122,Judul ACC,5,59,1,0
+2019100158,Sari Puspita,FST,Kimia,2019,3.35,1,146,Skripsi Selesai,10,47,1,0
+2020100159,Aulia Prasetyo,FITK,PGMI,2020,3.91,1,144,Semhas,16,43,1,0
+2019100160,Hendra Safitri,FST,Sistem Informasi,2019,3.31,0,146,Skripsi Selesai,15,41,1,0
+2021100161,Nisa Cahyani,FITK,PGMI,2021,3.52,0,147,Skripsi Selesai,18,40,1,0
+2021100162,Ahmad Maulana,FST,Sistem Informasi,2021,3.09,0,144,Skripsi Selesai,16,40,1,0
+2021100163,Zahra Utami,FST,Sistem Informasi,2021,3.75,2,146,Skripsi Selesai,10,44,1,0
+2018100164,Salma Maharani,FEBI,Akuntansi Syariah,2018,3.56,1,144,Semhas,12,46,0,0
+2019100165,Nur Fadillah,FEBI,Perbankan Syariah,2019,3.44,1,149,Skripsi Selesai,15,42,1,0
+2020100166,Ahmad Puspita,FST,Kimia,2020,3.33,2,146,Semhas,19,41,1,0
+2020100167,Zahra Permata,FEBI,Perbankan Syariah,2020,2.61,7,142,Belum,3,55,0,0
+2018100168,Hadi Setiawan,FST,Kimia,2018,3.55,2,146,Semhas,17,45,1,0
+2018100169,Salma Wibowo,FITK,PAI,2018,2.27,1,134,Sempro,9,50,0,0
+2020100170,Rina Wijaya,FST,Kimia,2020,3.72,1,146,Skripsi Selesai,13,43,1,0
+2018100171,Ratna Ramadhan,FEBI,Perbankan Syariah,2018,3.41,2,145,Skripsi Selesai,16,41,1,0
+2020100172,Dewi Ramadhani,FEBI,Akuntansi Syariah,2020,3.27,5,138,Judul ACC,5,66,0,0
+2019100173,Nur Kusuma,FST,Biologi,2019,2.94,3,129,Judul ACC,3,51,0,0
+2020100174,Wulan Utami,FST,Kimia,2020,3.83,0,149,Semhas,18,41,1,0
+2018100175,Sari Cahyani,FITK,PAI,2018,3.95,1,147,Skripsi Selesai,17,40,0,0
+2019100176,Hadi Saputra,FITK,PAI,2019,3.99,2,144,Skripsi Selesai,11,42,1,0
+2018100177,Nisa Susanto,FEBI,Akuntansi Syariah,2018,3.54,0,144,Skripsi Selesai,16,40,1,0
+2019100178,Salma Wibowo,FST,Kimia,2019,2.63,2,132,Judul ACC,3,71,0,0
+2018100179,Lestari Maulana,FST,Sistem Informasi,2018,3.91,0,145,Semhas,13,40,1,0
+2019100180,Lestari Syahputra,FITK,PGMI,2019,3.41,1,145,Skripsi Selesai,16,44,1,0
+2019100181,Rizki Suryadi,FITK,PAI,2019,3.26,2,149,Semhas,17,41,1,0
+2021100182,Dewi Ramadhan,FEBI,Perbankan Syariah,2021,2.74,2,132,Judul ACC,2,69,0,0
+2021100183,Hendra Prasetyo,FST,Biologi,2021,2.63,2,141,Belum,2,67,0,0
+2018100184,Aulia Fadillah,FST,Kimia,2018,2.37,5,130,Sempro,9,59,1,0
+2021100185,Dian Firmansyah,FST,Biologi,2021,3.08,3,141,Sempro,3,71,0,0
+2020100186,Siti Laksono,FEBI,Perbankan Syariah,2020,2.2,1,123,Judul ACC,5,67,1,0
+2020100187,Amira Ramadhan,FEBI,Akuntansi Syariah,2020,3.27,3,132,Sempro,3,57,1,0
+2019100188,Dimas Fadillah,FEBI,Akuntansi Syariah,2019,3.34,0,144,Skripsi Selesai,18,44,1,0
+2020100189,Hadi Maulana,FITK,PAI,2020,3.46,2,146,Semhas,11,44,1,0
+2021100190,Budi Utami,FST,Kimia,2021,2.41,2,131,Judul ACC,4,53,0,0
+2021100191,Rendi Saputra,FITK,PGMI,2021,3.44,1,129,Judul ACC,10,71,0,0
+2018100192,Galih Maharani,FEBI,Akuntansi Syariah,2018,3.54,2,148,Skripsi Selesai,10,46,1,0
+2018100193,Sari Maulana,FST,Kimia,2018,3.27,1,137,Belum,10,60,0,0
+2020100194,Dewi Utami,FITK,PAI,2020,2.08,2,134,Belum,11,64,0,0
+2020100195,Dian Hidayat,FITK,PGMI,2020,2.83,6,126,Belum,6,55,0,0
+2018100196,Faisal Cahyani,FITK,PAI,2018,3.12,2,148,Semhas,11,46,1,0
+2019100197,Siti Safitri,FEBI,Akuntansi Syariah,2019,3.46,2,145,Skripsi Selesai,16,40,1,0
+2019100198,Faisal Anggraini,FST,Kimia,2019,3.23,0,145,Skripsi Selesai,12,44,0,0
+2020100199,Rizki Nugroho,FITK,PAI,2020,3.72,2,144,Semhas,13,44,1,0
+2019100200,Lestari Handayani,FEBI,Perbankan Syariah,2019,3.63,0,145,Semhas,11,46,0,0
+2020100201,Yoga Puspita,FEBI,Perbankan Syariah,2020,2.03,7,132,Belum,3,51,0,0
+2020100202,Galih Ramadhani,FITK,PGMI,2020,2.53,6,136,Belum,6,60,0,0
+2018100203,Ayu Laksono,FST,Sistem Informasi,2018,3.27,0,145,Skripsi Selesai,18,46,1,0
+2020100204,Dimas Fadillah,FEBI,Akuntansi Syariah,2020,3.73,0,146,Skripsi Selesai,17,45,1,0
+2019100205,Rizki Suryadi,FEBI,Akuntansi Syariah,2019,3.23,0,144,Semhas,14,45,1,0
+2020100206,Putri Kurniawan,FST,Biologi,2020,3.38,2,145,Semhas,14,44,1,0
+2018100207,Budi Prasetyo,FITK,PGMI,2018,3.42,2,149,Skripsi Selesai,17,42,1,0
+2019100208,Rizki Anggraini,FST,Biologi,2019,2.25,4,123,Judul ACC,9,68,1,0
+2018100209,Ahmad Firmansyah,FEBI,Akuntansi Syariah,2018,2.91,5,133,Judul ACC,11,59,0,0
+2019100210,Faisal Puspita,FITK,PGMI,2019,3.04,1,146,Skripsi Selesai,17,45,1,0
+2018100211,Aulia Maulana,FITK,PAI,2018,3.97,0,144,Skripsi Selesai,12,43,1,0
+2019100212,Hadi Handayani,FITK,PAI,2019,3.26,2,145,Skripsi Selesai,11,45,1,0
+2018100213,Bayu Fadillah,FITK,PAI,2018,3.82,1,148,Skripsi Selesai,17,44,1,0
+2020100214,Ahmad Anggraini,FST,Sistem Informasi,2020,3.89,0,145,Semhas,18,47,1,0
+2020100215,Arif Santoso,FEBI,Akuntansi Syariah,2020,3.48,2,144,Semhas,11,43,1,0
+2019100216,Ratna Fadillah,FITK,PAI,2019,2.98,5,130,Sempro,3,63,0,0
+2019100217,Galih Maharani,FST,Biologi,2019,3.72,1,145,Skripsi Selesai,15,44,1,0
+2021100218,Nur Hidayat,FST,Kimia,2021,3.89,0,144,Semhas,11,47,1,0
+2018100219,Arif Ramadhani,FST,Kimia,2018,3.59,1,146,Skripsi Selesai,17,47,1,0
+2019100220,Aulia Maulana,FITK,PGMI,2019,3.86,0,149,Semhas,17,42,1,0
+2021100221,Wulan Safitri,FITK,PGMI,2021,3.28,3,135,Judul ACC,10,61,0,0
+2020100222,Nisa Wibowo,FEBI,Perbankan Syariah,2020,3.93,2,146,Skripsi Selesai,15,43,1,0
+2020100223,Eko Ramadhani,FITK,PGMI,2020,3.44,1,138,Sempro,8,58,0,0
+2019100224,Siti Anggraini,FEBI,Akuntansi Syariah,2019,2.34,7,137,Judul ACC,5,50,0,0
+2019100225,Hendra Prasetyo,FST,Kimia,2019,2.39,2,132,Sempro,2,57,0,0
+2018100226,Putri Santoso,FST,Biologi,2018,3.38,0,146,Skripsi Selesai,15,42,1,0
+2019100227,Laila Kusuma,FITK,PGMI,2019,3.43,1,147,Semhas,14,44,1,0
+2019100228,Amira Utami,FITK,PAI,2019,3.03,2,123,Sempro,2,60,1,0
+2019100229,Fajar Laksono,FST,Biologi,2019,2.71,6,143,Sempro,3,66,0,0
+2019100230,Salma Saputra,FST,Biologi,2019,3.45,4,122,Belum,5,60,1,0
+2020100231,Laila Syahputra,FEBI,Akuntansi Syariah,2020,3.82,2,146,Skripsi Selesai,19,46,1,0
+2019100232,Wahyu Hidayat,FITK,PAI,2019,3.47,0,146,Skripsi Selesai,18,46,1,0
+2020100233,Arif Handayani,FEBI,Akuntansi Syariah,2020,3.04,4,121,Judul ACC,5,70,0,0
+2020100234,Ayu Safitri,FITK,PAI,2020,3.95,0,148,Skripsi Selesai,14,42,1,0
+2021100235,Ahmad Handayani,FEBI,Akuntansi Syariah,2021,3.27,2,146,Semhas,10,41,1,0
+2021100236,Arif Firmansyah,FST,Kimia,2021,3.12,3,136,Sempro,10,60,0,0
+2019100237,Laila Saputra,FST,Kimia,2019,2.71,4,133,Belum,10,65,0,0
+2018100238,Ratna Permata,FST,Sistem Informasi,2018,3.16,6,137,Judul ACC,5,55,0,0
+2020100239,Rendi Puspita,FITK,PAI,2020,2.44,4,122,Judul ACC,5,62,0,0
+2020100240,Ilham Santoso,FEBI,Perbankan Syariah,2020,3.12,0,149,Semhas,13,43,1,0
+2018100241,Putri Cahyani,FST,Biologi,2018,3.49,2,149,Skripsi Selesai,15,44,1,0
+2018100242,Aulia Maharani,FEBI,Akuntansi Syariah,2018,3.43,0,144,Skripsi Selesai,17,44,1,0
+2019100243,Rizki Saputra,FST,Biologi,2019,2.59,7,125,Judul ACC,10,49,0,0
+2021100244,Agus Maharani,FITK,PGMI,2021,2.06,6,138,Sempro,9,57,0,0
+2018100245,Putri Syahputra,FST,Kimia,2018,3.57,2,149,Skripsi Selesai,15,43,1,0
+2021100246,Nisa Hakim,FEBI,Akuntansi Syariah,2021,3.78,1,147,Skripsi Selesai,10,41,1,0
+2018100247,Ayu Gunawan,FST,Sistem Informasi,2018,3.35,0,148,Skripsi Selesai,13,41,0,0
+2019100248,Andi Cahyani,FEBI,Akuntansi Syariah,2019,3.98,1,149,Skripsi Selesai,19,41,1,0
+2020100249,Faisal Ramadhan,FITK,PGMI,2020,3.17,0,146,Skripsi Selesai,12,42,0,0
+2019100250,Mega Cahyani,FITK,PGMI,2019,3.62,2,144,Skripsi Selesai,11,43,1,0
+2021100251,Galih Cahyani,FITK,PGMI,2021,2.94,4,134,Sempro,8,59,0,0
+2021100252,Galih Puspita,FST,Kimia,2021,3.6,1,145,Semhas,12,46,1,0
+2018100253,Siti Puspita,FEBI,Perbankan Syariah,2018,3.44,1,149,Semhas,16,43,1,0
+2018100254,Rina Permata,FEBI,Perbankan Syariah,2018,3.62,2,149,Semhas,13,44,1,0
+2021100255,Dian Handayani,FEBI,Akuntansi Syariah,2021,2.65,3,131,Judul ACC,3,54,0,0
+2019100256,Wulan Wijaya,FST,Kimia,2019,2.5,1,122,Judul ACC,11,67,0,0
+2020100257,Lestari Permata,FITK,PAI,2020,3.42,2,144,Skripsi Selesai,16,43,1,0
+2018100258,Amira Prasetyo,FEBI,Akuntansi Syariah,2018,3.09,5,143,Sempro,5,53,0,0
+2021100259,Amira Maharani,FST,Kimia,2021,3.15,4,143,Belum,3,65,0,0
+2020100260,Salma Kurniawan,FITK,PGMI,2020,3.44,0,145,Skripsi Selesai,13,41,1,0
+2020100261,Nisa Safitri,FST,Sistem Informasi,2020,2.63,2,138,Belum,4,70,0,0
+2018100262,Eko Susanto,FEBI,Akuntansi Syariah,2018,3.62,0,144,Skripsi Selesai,12,41,1,0
+2021100263,Hadi Suryadi,FEBI,Akuntansi Syariah,2021,3.6,1,147,Semhas,11,46,1,0
+2018100264,Wahyu Anggraini,FST,Biologi,2018,2.74,6,141,Sempro,9,55,0,0
+2018100265,Dian Maharani,FITK,PAI,2018,2.14,1,144,Judul ACC,10,50,1,0
+2020100266,Faisal Kurniawan,FITK,PAI,2020,2.49,4,143,Sempro,5,61,0,0
+2020100267,Salma Fadillah,FEBI,Akuntansi Syariah,2020,3.24,2,149,Semhas,19,44,1,0
+2019100268,Nisa Cahyani,FST,Kimia,2019,2.22,5,139,Belum,9,59,0,0
+2021100269,Ayu Nugroho,FEBI,Perbankan Syariah,2021,2.25,4,144,Judul ACC,6,63,0,0
+2018100270,Rina Wibowo,FST,Biologi,2018,3.78,2,149,Skripsi Selesai,13,41,1,0
+2019100271,Zahra Gunawan,FITK,PGMI,2019,3.53,1,148,Semhas,10,46,1,0
+2020100272,Siti Suryadi,FITK,PGMI,2020,3.93,0,144,Semhas,10,42,1,0
+2019100273,Eko Safitri,FITK,PAI,2019,2.6,2,143,Judul ACC,3,66,0,0
+2018100274,Arif Wibowo,FST,Sistem Informasi,2018,2.68,7,130,Sempro,3,71,0,1
+2021100275,Nur Ramadhani,FITK,PAI,2021,3.13,1,148,Semhas,13,47,1,0
+2019100276,Dewi Hidayat,FEBI,Perbankan Syariah,2019,3.67,1,148,Semhas,10,46,1,0
+2021100277,Ayu Kusuma,FST,Sistem Informasi,2021,3.23,2,149,Semhas,11,40,1,0
+2020100278,Salma Saputra,FST,Sistem Informasi,2020,2.56,6,137,Belum,3,65,0,0
+2019100279,Dewi Laksono,FITK,PGMI,2019,2.86,4,127,Judul ACC,10,62,0,0
+2021100280,Laila Gunawan,FEBI,Akuntansi Syariah,2021,2.32,6,140,Judul ACC,6,57,0,0
+2019100281,Faisal Kurniawan,FST,Kimia,2019,3.16,1,144,Skripsi Selesai,10,40,1,0
+2018100282,Rina Anggraini,FITK,PAI,2018,3.17,5,128,Sempro,5,50,0,0
+2018100283,Salma Wibowo,FEBI,Perbankan Syariah,2018,3.39,3,125,Judul ACC,3,66,0,0
+2018100284,Nisa Santoso,FEBI,Perbankan Syariah,2018,2.65,3,120,Sempro,9,70,0,0
+2020100285,Siti Handayani,FST,Sistem Informasi,2020,3.32,1,148,Semhas,12,43,1,0
+2018100286,Salma Laksono,FEBI,Perbankan Syariah,2018,3.24,0,146,Semhas,15,41,1,0
+2020100287,Zahra Laksono,FITK,PAI,2020,3.0,2,121,Judul ACC,10,51,0,0
+2018100288,Wahyu Wibowo,FST,Biologi,2018,2.78,6,140,Belum,11,60,0,0
+2018100289,Galih Prasetyo,FST,Biologi,2018,3.58,2,146,Semhas,16,45,1,0
+2019100290,Dian Kurniawan,FITK,PGMI,2019,3.43,5,140,Belum,8,59,0,0
+2020100291,Galih Setiawan,FITK,PGMI,2020,2.11,7,144,Sempro,5,59,0,0
+2020100292,Fajar Kurniawan,FITK,PAI,2020,3.93,1,146,Semhas,11,45,1,0
+2018100293,Dewi Maharani,FST,Kimia,2018,2.78,6,134,Sempro,4,56,0,0
+2021100294,Dimas Saputra,FITK,PAI,2021,3.72,1,144,Semhas,13,41,1,0
+2018100295,Zahra Hidayat,FEBI,Perbankan Syariah,2018,3.12,1,148,Skripsi Selesai,16,46,1,0
+2021100296,Sari Cahyani,FEBI,Perbankan Syariah,2021,2.28,4,139,Judul ACC,5,70,0,0
+2020100297,Aulia Fadillah,FST,Biologi,2020,2.56,5,129,Sempro,8,70,0,0
+2019100298,Fajar Handayani,FST,Kimia,2019,3.59,1,144,Semhas,19,47,1,0
+2019100299,Rendi Prasetyo,FEBI,Akuntansi Syariah,2019,3.91,0,145,Skripsi Selesai,14,43,1,0
+2019100300,Mega Safitri,FST,Kimia,2019,3.28,7,129,Belum,10,66,0,0
+2020100301,Eko Puspita,FITK,PGMI,2020,2.68,2,124,Belum,2,51,0,0
+2021100302,Galih Laksono,FST,Sistem Informasi,2021,2.33,1,141,Sempro,6,63,1,0
+2020100303,Budi Utami,FST,Biologi,2020,2.82,2,128,Sempro,10,50,0,0
+2021100304,Hadi Suryadi,FITK,PAI,2021,3.7,2,145,Skripsi Selesai,15,44,1,0
+2020100305,Fajar Saputra,FST,Kimia,2020,2.02,4,133,Belum,4,52,0,0
+2019100306,Sari Fadillah,FST,Kimia,2019,3.91,0,149,Semhas,13,47,1,0
+2018100307,Zahra Susanto,FEBI,Perbankan Syariah,2018,2.29,1,125,Sempro,10,55,0,0
+2021100308,Siti Kusuma,FST,Kimia,2021,3.83,0,147,Semhas,14,47,1,0
+2019100309,Arif Kusuma,FST,Sistem Informasi,2019,3.68,0,145,Skripsi Selesai,12,45,1,0
+2019100310,Irfan Wijaya,FITK,PGMI,2019,3.38,1,144,Semhas,12,41,1,0
+2020100311,Aulia Maulana,FST,Sistem Informasi,2020,3.06,1,147,Semhas,14,44,1,0
+2018100312,Andi Santoso,FST,Kimia,2018,2.3,2,144,Judul ACC,8,64,0,0
+2021100313,Budi Prasetyo,FEBI,Akuntansi Syariah,2021,3.66,2,149,Skripsi Selesai,16,43,1,0
+2020100314,Wahyu Setiawan,FEBI,Akuntansi Syariah,2020,3.99,0,144,Semhas,14,43,1,0
+2019100315,Sari Syahputra,FEBI,Akuntansi Syariah,2019,3.79,0,148,Semhas,15,43,1,0
+2019100316,Lestari Kusuma,FITK,PAI,2019,3.12,2,145,Skripsi Selesai,11,40,1,0
+2018100317,Aulia Safitri,FST,Sistem Informasi,2018,3.24,0,146,Semhas,12,43,1,0
+2019100318,Ahmad Syahputra,FST,Kimia,2019,3.6,2,149,Skripsi Selesai,12,45,1,0
+2020100319,Ilham Ramadhani,FST,Biologi,2020,3.57,1,147,Skripsi Selesai,10,41,0,0
+2019100320,Eko Pratama,FST,Biologi,2019,2.57,2,133,Belum,7,51,1,0
+2021100321,Putri Kurniawan,FITK,PGMI,2021,3.82,2,148,Semhas,12,41,1,0
+2020100322,Rina Suryadi,FEBI,Akuntansi Syariah,2020,2.52,4,137,Sempro,11,50,0,0
+2018100323,Ilham Ramadhan,FITK,PGMI,2018,3.31,2,149,Semhas,10,45,1,0
+2021100324,Budi Maulana,FST,Sistem Informasi,2021,2.26,3,122,Belum,10,54,0,0
+2018100325,Muhammad Hakim,FST,Kimia,2018,2.18,5,121,Sempro,5,63,0,0
+2021100326,Nisa Laksono,FST,Sistem Informasi,2021,3.78,0,149,Skripsi Selesai,13,41,1,0
+2018100327,Galih Nugroho,FST,Kimia,2018,3.64,0,146,Skripsi Selesai,11,43,1,0
+2020100328,Salma Laksono,FEBI,Akuntansi Syariah,2020,3.06,2,145,Skripsi Selesai,19,40,1,0
+2019100329,Nur Wijaya,FST,Kimia,2019,3.75,2,144,Semhas,16,42,1,0
+2018100330,Laila Maulana,FST,Kimia,2018,3.12,1,149,Semhas,12,46,0,0
+2021100331,Eko Laksono,FEBI,Perbankan Syariah,2021,2.93,4,126,Judul ACC,9,65,0,0
+2018100332,Rizki Wibowo,FST,Sistem Informasi,2018,2.46,4,123,Judul ACC,7,55,0,0
+2019100333,Nur Gunawan,FITK,PAI,2019,3.89,1,148,Semhas,12,46,1,0
+2020100334,Salma Wijaya,FITK,PAI,2020,3.83,0,148,Semhas,15,44,1,0
+2019100335,Faisal Suryadi,FST,Kimia,2019,3.13,0,149,Semhas,15,46,1,0
+2018100336,Fitri Setiawan,FEBI,Akuntansi Syariah,2018,2.21,7,124,Judul ACC,2,61,0,0
+2018100337,Mega Nugroho,FST,Biologi,2018,2.94,5,137,Sempro,6,61,0,0
+2021100338,Fitri Maulana,FEBI,Perbankan Syariah,2021,3.11,2,148,Skripsi Selesai,13,47,1,0
+2020100339,Dimas Setiawan,FEBI,Akuntansi Syariah,2020,3.13,1,147,Skripsi Selesai,11,47,1,0
+2020100340,Ahmad Susanto,FITK,PAI,2020,3.39,1,145,Semhas,14,41,1,0
+2018100341,Ilham Kurniawan,FST,Kimia,2018,3.1,0,144,Semhas,10,41,1,0
+2021100342,Muhammad Nugroho,FST,Kimia,2021,3.28,1,145,Semhas,17,44,1,0
+2021100343,Laila Safitri,FITK,PGMI,2021,2.99,3,141,Sempro,9,65,0,0
+2020100344,Dian Ramadhan,FEBI,Akuntansi Syariah,2020,2.68,5,138,Sempro,6,60,0,0
+2018100345,Hadi Safitri,FEBI,Akuntansi Syariah,2018,3.05,0,146,Semhas,10,44,0,0
+2020100346,Fajar Ramadhan,FEBI,Perbankan Syariah,2020,3.01,0,147,Skripsi Selesai,14,47,1,0
+2019100347,Fajar Ramadhan,FST,Kimia,2019,3.99,2,146,Semhas,16,42,0,0
+2021100348,Putri Ramadhani,FST,Biologi,2021,3.41,0,149,Semhas,15,47,1,0
+2021100349,Siti Handayani,FEBI,Akuntansi Syariah,2021,3.02,0,144,Skripsi Selesai,18,41,1,0
+2020100350,Fajar Suryadi,FST,Sistem Informasi,2020,3.12,1,147,Semhas,18,40,1,0
+2018100351,Bayu Safitri,FEBI,Perbankan Syariah,2018,3.04,1,145,Skripsi Selesai,14,43,1,0
+2021100352,Nisa Prasetyo,FST,Sistem Informasi,2021,3.11,0,148,Skripsi Selesai,11,42,1,0
+2019100353,Sari Nugroho,FST,Sistem Informasi,2019,3.93,2,144,Semhas,18,47,1,0
+2020100354,Dimas Susanto,FEBI,Akuntansi Syariah,2020,3.39,1,149,Semhas,13,45,0,0
+2021100355,Ayu Gunawan,FEBI,Akuntansi Syariah,2021,3.2,1,144,Skripsi Selesai,17,44,1,0
+2020100356,Fitri Prasetyo,FST,Biologi,2020,2.48,7,136,Belum,10,63,0,0
+2019100357,Andi Prasetyo,FST,Sistem Informasi,2019,2.33,6,127,Belum,9,62,0,0
+2020100358,Siti Wibowo,FITK,PAI,2020,3.05,1,149,Skripsi Selesai,18,45,1,0
+2021100359,Dian Safitri,FST,Biologi,2021,3.16,0,148,Skripsi Selesai,13,42,1,0
+2019100360,Dimas Prasetyo,FEBI,Akuntansi Syariah,2019,3.51,0,149,Semhas,14,44,1,0
+2018100361,Mega Nugroho,FITK,PAI,2018,3.3,2,148,Skripsi Selesai,16,43,1,0
+2020100362,Muhammad Ramadhan,FST,Kimia,2020,2.65,2,135,Judul ACC,9,49,0,0
+2021100363,Eko Wijaya,FST,Sistem Informasi,2021,3.49,3,129,Judul ACC,3,59,0,0
+2018100364,Zahra Safitri,FST,Sistem Informasi,2018,3.73,2,146,Skripsi Selesai,11,40,1,0
+2021100365,Indah Ramadhan,FST,Biologi,2021,2.83,6,129,Belum,11,70,0,0
+2021100366,Nisa Handayani,FEBI,Akuntansi Syariah,2021,2.3,2,140,Sempro,10,68,0,0
+2020100367,Wulan Susanto,FITK,PGMI,2020,3.26,6,143,Judul ACC,4,53,0,0
+2019100368,Dian Santoso,FEBI,Akuntansi Syariah,2019,3.45,1,149,Semhas,12,41,1,0
+2018100369,Andi Saputra,FEBI,Perbankan Syariah,2018,2.0,7,140,Sempro,11,54,1,0
+2019100370,Indah Santoso,FITK,PAI,2019,3.79,0,147,Semhas,12,47,1,0
+2018100371,Ratna Prasetyo,FEBI,Perbankan Syariah,2018,3.56,1,145,Semhas,11,42,1,0
+2020100372,Dian Hakim,FEBI,Perbankan Syariah,2020,3.32,2,149,Skripsi Selesai,12,45,0,0
+2021100373,Fitri Pratama,FST,Kimia,2021,3.78,1,148,Semhas,13,47,1,0
+2020100374,Indah Ramadhani,FEBI,Akuntansi Syariah,2020,3.15,2,144,Skripsi Selesai,16,40,1,0
+2019100375,Nur Pratama,FITK,PGMI,2019,3.06,2,146,Semhas,18,43,1,0
+2019100376,Sari Pratama,FITK,PGMI,2019,2.63,4,139,Judul ACC,7,63,0,0
+2019100377,Dian Handayani,FST,Biologi,2019,3.11,2,135,Belum,6,68,0,0
+2018100378,Sari Wibowo,FST,Biologi,2018,2.25,3,136,Belum,7,61,0,0
+2019100379,Ratna Gunawan,FEBI,Akuntansi Syariah,2019,3.3,0,146,Semhas,19,42,1,0
+2019100380,Wulan Nugroho,FST,Biologi,2019,3.38,0,147,Skripsi Selesai,10,44,1,0
+2019100381,Amira Handayani,FST,Biologi,2019,3.06,2,123,Belum,8,55,0,0
+2019100382,Wulan Handayani,FST,Biologi,2019,3.17,4,125,Sempro,10,70,0,0
+2019100383,Aulia Maulana,FEBI,Akuntansi Syariah,2019,2.2,7,139,Judul ACC,9,52,0,0
+2018100384,Siti Firmansyah,FEBI,Perbankan Syariah,2018,3.06,1,149,Skripsi Selesai,16,42,1,0
+2020100385,Mega Nugroho,FITK,PAI,2020,2.37,6,129,Belum,10,61,1,0
+2019100386,Muhammad Utami,FST,Biologi,2019,3.49,2,147,Skripsi Selesai,11,41,1,0
+2020100387,Arif Maharani,FEBI,Akuntansi Syariah,2020,3.53,0,146,Semhas,16,45,1,0
+2020100388,Fitri Handayani,FEBI,Akuntansi Syariah,2020,3.73,2,147,Skripsi Selesai,17,46,1,0
+2021100389,Mega Suryadi,FST,Biologi,2021,2.08,4,143,Belum,10,53,0,0
+2019100390,Fitri Permata,FST,Kimia,2019,2.22,7,124,Sempro,9,65,0,0
+2020100391,Wahyu Firmansyah,FITK,PAI,2020,3.95,0,148,Semhas,18,40,1,0
+2019100392,Irfan Wibowo,FITK,PAI,2019,2.63,1,126,Belum,7,71,0,0
+2018100393,Aulia Hakim,FEBI,Perbankan Syariah,2018,3.11,1,147,Semhas,19,42,1,0
+2018100394,Salma Setiawan,FEBI,Akuntansi Syariah,2018,2.82,2,125,Belum,7,50,0,0
+2018100395,Andi Wijaya,FITK,PGMI,2018,3.14,1,144,Skripsi Selesai,11,41,1,0
+2019100396,Aulia Susanto,FITK,PAI,2019,2.69,7,141,Judul ACC,9,63,0,0
+2021100397,Fitri Santoso,FST,Sistem Informasi,2021,3.36,2,146,Skripsi Selesai,10,47,1,0
+2021100398,Budi Fadillah,FITK,PGMI,2021,3.16,2,147,Semhas,13,45,1,0
+2020100399,Fitri Ramadhani,FITK,PGMI,2020,3.88,1,147,Semhas,18,47,1,0
+2019100400,Agus Anggraini,FEBI,Akuntansi Syariah,2019,2.84,2,144,Judul ACC,9,51,1,0
+2021100401,Putri Laksono,FEBI,Akuntansi Syariah,2021,3.39,2,149,Semhas,16,43,1,0
+2020100402,Andi Susanto,FITK,PAI,2020,2.57,3,124,Sempro,4,59,0,0
+2021100403,Wulan Puspita,FITK,PGMI,2021,3.09,0,147,Skripsi Selesai,14,44,1,0
+2021100404,Budi Gunawan,FITK,PGMI,2021,2.59,6,127,Judul ACC,3,58,0,0
+2021100405,Dewi Susanto,FEBI,Perbankan Syariah,2021,3.19,7,135,Sempro,4,61,0,0
+2020100406,Dian Cahyani,FEBI,Perbankan Syariah,2020,2.25,6,120,Belum,2,71,0,0
+2021100407,Agus Utami,FST,Sistem Informasi,2021,3.73,2,148,Skripsi Selesai,13,45,1,0
+2019100408,Ratna Utami,FEBI,Perbankan Syariah,2019,3.29,1,131,Judul ACC,8,64,0,0
+2018100409,Nur Maulana,FEBI,Akuntansi Syariah,2018,3.98,0,149,Semhas,11,43,1,0
+2021100410,Ratna Permata,FST,Kimia,2021,2.64,7,124,Judul ACC,10,51,0,0
+2018100411,Eko Susanto,FST,Kimia,2018,3.82,1,149,Semhas,14,42,0,0
+2018100412,Andi Santoso,FST,Sistem Informasi,2018,3.3,1,145,Skripsi Selesai,15,42,1,0
+2021100413,Siti Wibowo,FITK,PAI,2021,3.47,2,147,Skripsi Selesai,18,44,1,0
+2021100414,Galih Wijaya,FEBI,Perbankan Syariah,2021,3.83,1,145,Semhas,14,43,1,0
+2021100415,Andi Utami,FST,Biologi,2021,3.72,2,147,Semhas,11,40,1,0
+2020100416,Zahra Cahyani,FST,Kimia,2020,3.75,0,149,Skripsi Selesai,10,44,1,0
+2021100417,Rizki Setiawan,FEBI,Perbankan Syariah,2021,3.98,2,144,Semhas,13,44,1,0
+2021100418,Ayu Ramadhani,FST,Kimia,2021,3.31,2,149,Semhas,18,43,1,0
+2021100419,Nur Setiawan,FEBI,Perbankan Syariah,2021,2.11,7,122,Belum,5,63,0,0
+2019100420,Nur Wijaya,FST,Biologi,2019,3.07,0,148,Semhas,14,45,1,0
+2021100421,Muhammad Santoso,FST,Kimia,2021,3.31,7,128,Judul ACC,4,61,0,0
+2020100422,Rendi Syahputra,FST,Biologi,2020,3.91,2,146,Semhas,16,42,1,0
+2020100423,Rendi Firmansyah,FST,Kimia,2020,3.38,1,147,Skripsi Selesai,14,47,1,0
+2019100424,Andi Maharani,FEBI,Akuntansi Syariah,2019,3.98,1,146,Semhas,13,40,1,0
+2018100425,Siti Anggraini,FST,Biologi,2018,3.03,1,149,Semhas,18,42,1,0
+2019100426,Aulia Setiawan,FEBI,Akuntansi Syariah,2019,3.13,1,139,Judul ACC,8,62,1,0
+2020100427,Galih Laksono,FITK,PGMI,2020,3.63,0,147,Semhas,12,46,1,0
+2021100428,Faisal Puspita,FST,Biologi,2021,3.7,0,147,Semhas,17,40,1,0
+2019100429,Bayu Firmansyah,FEBI,Perbankan Syariah,2019,3.57,0,149,Skripsi Selesai,14,42,1,0
+2018100430,Hadi Santoso,FST,Kimia,2018,3.74,2,147,Skripsi Selesai,17,41,1,0
+2018100431,Yoga Maharani,FITK,PAI,2018,3.34,2,148,Semhas,10,47,1,0
+2019100432,Aulia Saputra,FST,Sistem Informasi,2019,3.27,1,145,Semhas,14,46,1,0
+2018100433,Lestari Nugroho,FITK,PAI,2018,3.83,2,147,Semhas,10,44,1,0
+2018100434,Siti Hakim,FITK,PAI,2018,3.03,2,144,Semhas,11,47,1,0
+2021100435,Laila Ramadhan,FST,Sistem Informasi,2021,3.52,2,147,Skripsi Selesai,15,43,1,0
+2019100436,Dimas Maharani,FEBI,Akuntansi Syariah,2019,2.9,2,139,Belum,7,56,0,0
+2018100437,Rendi Puspita,FEBI,Perbankan Syariah,2018,2.89,5,138,Belum,5,71,0,0
+2020100438,Ahmad Wibowo,FITK,PGMI,2020,3.23,0,146,Skripsi Selesai,15,43,1,0
+2019100439,Nur Anggraini,FITK,PAI,2019,3.47,0,144,Semhas,17,46,1,0
+2019100440,Arif Ramadhani,FEBI,Perbankan Syariah,2019,3.25,0,148,Skripsi Selesai,15,41,1,0
+2020100441,Eko Kurniawan,FST,Sistem Informasi,2020,3.28,0,144,Semhas,10,42,1,0
+2021100442,Indah Susanto,FST,Sistem Informasi,2021,3.45,0,148,Skripsi Selesai,15,40,1,0
+2019100443,Eko Anggraini,FST,Kimia,2019,3.83,0,145,Skripsi Selesai,16,44,0,0
+2018100444,Nisa Kurniawan,FITK,PGMI,2018,3.51,2,149,Skripsi Selesai,18,40,0,0
+2021100445,Dimas Laksono,FITK,PGMI,2021,3.62,0,146,Semhas,16,46,1,0
+2018100446,Muhammad Pratama,FST,Sistem Informasi,2018,3.68,1,146,Semhas,10,47,1,0
+2021100447,Wahyu Ramadhan,FITK,PGMI,2021,3.32,5,140,Sempro,2,61,0,0
+2019100448,Ahmad Kurniawan,FEBI,Perbankan Syariah,2019,3.23,1,133,Belum,8,61,0,0
+2020100449,Hendra Pratama,FST,Biologi,2020,3.6,1,145,Skripsi Selesai,11,43,1,0
+2019100450,Zahra Fadillah,FST,Biologi,2019,2.99,5,138,Belum,9,68,0,0
+2018100451,Putri Anggraini,FITK,PGMI,2018,3.08,2,144,Semhas,16,41,0,0
+2020100452,Andi Utami,FEBI,Akuntansi Syariah,2020,2.97,3,130,Belum,11,62,0,0
+2019100453,Ahmad Hidayat,FEBI,Akuntansi Syariah,2019,3.12,2,147,Semhas,12,43,1,0
+2019100454,Laila Hidayat,FITK,PGMI,2019,3.9,1,146,Skripsi Selesai,17,41,1,0
+2018100455,Budi Prasetyo,FITK,PAI,2018,2.8,3,120,Judul ACC,8,61,0,0
+2020100456,Hendra Nugroho,FST,Sistem Informasi,2020,3.12,0,144,Skripsi Selesai,16,47,0,0
+2018100457,Mega Hidayat,FST,Sistem Informasi,2018,3.39,2,145,Semhas,13,42,1,0
+2018100458,Wahyu Gunawan,FITK,PGMI,2018,3.31,1,149,Skripsi Selesai,11,47,1,0
+2020100459,Ratna Pratama,FST,Biologi,2020,3.58,0,146,Semhas,19,42,1,0
+2018100460,Irfan Safitri,FITK,PGMI,2018,3.39,2,145,Semhas,17,43,1,0
+2018100461,Amira Fadillah,FITK,PAI,2018,2.07,1,120,Judul ACC,5,67,0,0
+2018100462,Bayu Permata,FITK,PAI,2018,3.38,2,146,Semhas,10,40,1,0
+2019100463,Amira Saputra,FST,Kimia,2019,2.8,4,143,Belum,7,49,0,0
+2020100464,Yoga Suryadi,FST,Biologi,2020,2.21,5,143,Judul ACC,9,51,1,0
+2020100465,Sari Susanto,FST,Biologi,2020,3.1,1,149,Skripsi Selesai,19,42,0,0
+2019100466,Nisa Hidayat,FEBI,Perbankan Syariah,2019,3.15,0,149,Semhas,19,44,1,0
+2019100467,Faisal Utami,FEBI,Akuntansi Syariah,2019,3.96,0,146,Skripsi Selesai,16,45,0,0
+2021100468,Hadi Kusuma,FST,Biologi,2021,2.82,5,132,Belum,5,65,0,0
+2018100469,Nur Susanto,FEBI,Perbankan Syariah,2018,3.16,5,124,Sempro,10,65,0,0
+2018100470,Ahmad Santoso,FEBI,Akuntansi Syariah,2018,3.76,2,146,Semhas,12,41,1,0
+2019100471,Dimas Pratama,FST,Sistem Informasi,2019,3.19,0,148,Skripsi Selesai,14,43,1,0
+2020100472,Rizki Setiawan,FST,Sistem Informasi,2020,3.35,2,148,Semhas,12,44,1,0
+2020100473,Ayu Fadillah,FITK,PGMI,2020,2.31,5,136,Sempro,4,66,0,0
+2021100474,Rendi Gunawan,FEBI,Akuntansi Syariah,2021,3.79,2,148,Semhas,16,44,1,0
+2021100475,Lestari Permata,FST,Biologi,2021,3.48,1,146,Semhas,14,41,1,0
+2020100476,Ayu Wijaya,FITK,PAI,2020,3.46,1,148,Semhas,15,42,1,0
+2020100477,Andi Maharani,FST,Kimia,2020,3.79,0,149,Skripsi Selesai,19,43,0,0
+2019100478,Sari Pratama,FST,Sistem Informasi,2019,3.46,1,145,Semhas,13,45,1,0
+2020100479,Ratna Hidayat,FST,Biologi,2020,3.76,2,146,Semhas,18,42,1,0
+2019100480,Ayu Fadillah,FST,Biologi,2019,3.34,3,137,Sempro,4,63,0,0
+2020100481,Andi Gunawan,FST,Biologi,2020,3.81,2,144,Semhas,17,43,1,0
+2018100482,Fajar Permata,FITK,PGMI,2018,3.85,2,149,Skripsi Selesai,12,42,1,0
+2018100483,Irfan Hidayat,FST,Kimia,2018,3.63,2,145,Semhas,15,44,1,0
+2019100484,Wahyu Safitri,FEBI,Akuntansi Syariah,2019,3.04,2,140,Sempro,3,57,0,0
+2021100485,Eko Prasetyo,FST,Biologi,2021,2.79,6,134,Belum,4,67,0,0
+2019100486,Dian Maulana,FEBI,Akuntansi Syariah,2019,3.24,7,126,Sempro,4,49,0,0
+2021100487,Rendi Cahyani,FST,Kimia,2021,3.11,5,132,Belum,9,56,0,0
+2018100488,Hadi Utami,FITK,PAI,2018,3.21,1,123,Sempro,4,50,0,0
+2020100489,Ratna Handayani,FST,Biologi,2020,3.49,1,149,Skripsi Selesai,13,45,0,0
+2020100490,Andi Laksono,FST,Sistem Informasi,2020,3.35,2,149,Semhas,11,44,1,0
+2018100491,Yoga Hakim,FST,Sistem Informasi,2018,3.87,1,144,Semhas,16,41,1,0
+2019100492,Muhammad Nugroho,FEBI,Perbankan Syariah,2019,3.48,1,145,Semhas,19,44,0,0
+2021100493,Lestari Puspita,FEBI,Perbankan Syariah,2021,3.23,2,146,Semhas,17,46,1,0
+2019100494,Bayu Syahputra,FEBI,Perbankan Syariah,2019,3.27,1,148,Skripsi Selesai,16,44,1,0
+2020100495,Siti Wijaya,FST,Biologi,2020,3.64,0,148,Skripsi Selesai,14,42,1,0
+2018100496,Sari Cahyani,FST,Biologi,2018,3.76,2,144,Semhas,16,46,0,0
+2021100497,Eko Firmansyah,FITK,PGMI,2021,3.59,1,147,Semhas,13,47,1,0
+2019100498,Faisal Maharani,FITK,PAI,2019,3.71,0,149,Semhas,13,44,0,0
+2020100499,Zahra Maharani,FITK,PGMI,2020,2.41,7,133,Belum,3,66,0,0
+2021100500,Irfan Suryadi,FST,Kimia,2021,2.08,4,136,Belum,10,65,0,0
+2019100501,Salma Kurniawan,FITK,PAI,2019,3.07,6,125,Judul ACC,2,71,0,0
+2021100502,Ratna Permata,FITK,PAI,2021,2.01,5,131,Judul ACC,10,59,0,0
+2018100503,Nisa Hakim,FEBI,Perbankan Syariah,2018,3.27,2,145,Skripsi Selesai,13,43,0,0
+2019100504,Putri Setiawan,FITK,PGMI,2019,2.65,1,125,Sempro,9,60,0,0
+2020100505,Ayu Setiawan,FEBI,Akuntansi Syariah,2020,3.69,1,148,Semhas,10,43,0,0
+2020100506,Budi Wibowo,FEBI,Perbankan Syariah,2020,3.01,7,142,Sempro,6,69,0,0
+2020100507,Budi Wijaya,FST,Sistem Informasi,2020,3.45,4,130,Judul ACC,2,52,0,0
+2020100508,Wulan Pratama,FST,Biologi,2020,2.4,4,138,Belum,4,60,0,0
+2018100509,Indah Wibowo,FST,Biologi,2018,3.36,2,147,Semhas,18,42,1,0
+2020100510,Ayu Hidayat,FST,Kimia,2020,3.63,2,147,Semhas,18,43,1,0
+2020100511,Amira Ramadhan,FEBI,Akuntansi Syariah,2020,2.62,5,123,Sempro,3,64,0,0
+2018100512,Wahyu Kurniawan,FST,Biologi,2018,2.71,6,120,Judul ACC,5,61,0,0
+2020100513,Hadi Kurniawan,FST,Kimia,2020,2.44,7,123,Judul ACC,3,51,0,0
+2021100514,Rina Wijaya,FST,Biologi,2021,2.08,4,127,Belum,7,70,0,0
+2018100515,Arif Ramadhan,FST,Sistem Informasi,2018,2.43,3,132,Sempro,10,65,0,0
+2019100516,Hadi Nugroho,FITK,PGMI,2019,2.82,7,140,Sempro,11,62,0,0
+2018100517,Hendra Maharani,FEBI,Akuntansi Syariah,2018,3.34,1,144,Semhas,13,45,1,0
+2019100518,Arif Santoso,FITK,PGMI,2019,3.74,1,144,Skripsi Selesai,15,43,1,0
+2021100519,Bayu Hidayat,FST,Biologi,2021,3.32,2,125,Belum,2,68,0,0
+2020100520,Ayu Puspita,FEBI,Perbankan Syariah,2020,3.16,4,131,Judul ACC,7,69,0,0
+2019100521,Dimas Laksono,FST,Kimia,2019,3.21,2,124,Belum,7,55,0,0
+2021100522,Siti Santoso,FEBI,Perbankan Syariah,2021,3.34,2,145,Skripsi Selesai,16,43,1,0
+2018100523,Dian Maulana,FST,Biologi,2018,3.0,2,148,Skripsi Selesai,13,44,1,0
+2020100524,Eko Utami,FST,Biologi,2020,3.01,3,127,Sempro,2,71,0,0
+2018100525,Mega Santoso,FITK,PAI,2018,3.21,2,147,Semhas,17,42,1,0
+2018100526,Hendra Suryadi,FEBI,Perbankan Syariah,2018,3.25,0,147,Semhas,16,43,1,0
+2019100527,Nur Kusuma,FST,Biologi,2019,3.99,2,148,Semhas,17,47,1,0
+2021100528,Budi Puspita,FST,Biologi,2021,3.96,1,144,Semhas,10,42,1,0
+2019100529,Rendi Hidayat,FEBI,Perbankan Syariah,2019,3.14,1,144,Semhas,19,42,1,0
+2018100530,Dewi Maulana,FEBI,Akuntansi Syariah,2018,3.98,2,147,Skripsi Selesai,10,40,1,0
+2020100531,Agus Gunawan,FST,Sistem Informasi,2020,2.44,4,144,Sempro,10,62,0,0
+2019100532,Budi Maharani,FST,Kimia,2019,3.4,4,139,Judul ACC,10,59,0,0
+2021100533,Arif Firmansyah,FITK,PAI,2021,3.96,2,145,Semhas,19,44,1,0
+2019100534,Galih Kurniawan,FEBI,Perbankan Syariah,2019,3.27,1,149,Skripsi Selesai,11,45,1,0
+2019100535,Fitri Firmansyah,FST,Sistem Informasi,2019,3.46,2,149,Skripsi Selesai,15,44,1,0
+2021100536,Rina Safitri,FEBI,Perbankan Syariah,2021,3.05,0,144,Skripsi Selesai,11,42,1,0
+2020100537,Aulia Fadillah,FITK,PAI,2020,3.96,2,147,Semhas,17,47,1,0
+2020100538,Rendi Pratama,FITK,PGMI,2020,2.85,3,124,Belum,10,66,0,0
+2020100539,Salma Handayani,FITK,PGMI,2020,3.21,1,145,Semhas,15,43,1,0
+2021100540,Salma Santoso,FST,Biologi,2021,3.36,2,136,Sempro,6,64,0,0
+2019100541,Rendi Handayani,FEBI,Akuntansi Syariah,2019,2.59,2,127,Sempro,5,63,0,0
+2019100542,Irfan Puspita,FITK,PGMI,2019,3.0,3,139,Belum,9,66,1,0
+2019100543,Laila Setiawan,FEBI,Perbankan Syariah,2019,2.9,5,129,Judul ACC,5,53,0,0
+2021100544,Andi Ramadhan,FEBI,Perbankan Syariah,2021,2.34,3,140,Judul ACC,9,58,0,0
+2021100545,Putri Firmansyah,FITK,PGMI,2021,3.51,2,149,Semhas,14,42,1,0
+2018100546,Arif Nugroho,FST,Kimia,2018,3.89,0,145,Skripsi Selesai,13,40,1,0
+2019100547,Arif Suryadi,FST,Kimia,2019,3.92,2,144,Semhas,18,44,0,0
+2020100548,Mega Hidayat,FITK,PGMI,2020,3.39,0,149,Semhas,12,42,1,0
+2018100549,Galih Puspita,FEBI,Perbankan Syariah,2018,3.28,0,145,Semhas,13,44,1,0
+2021100550,Arif Safitri,FITK,PGMI,2021,3.42,0,145,Semhas,10,41,1,0
+2019100551,Hadi Gunawan,FST,Biologi,2019,2.15,2,130,Sempro,10,57,1,0
+2018100552,Eko Santoso,FEBI,Akuntansi Syariah,2018,3.18,1,148,Semhas,18,44,1,0
+2021100553,Rizki Ramadhan,FITK,PGMI,2021,3.44,2,148,Semhas,12,43,1,0
+2019100554,Nisa Ramadhan,FEBI,Akuntansi Syariah,2019,2.22,7,134,Sempro,8,55,0,0
+2019100555,Rizki Safitri,FITK,PAI,2019,2.63,4,142,Sempro,11,68,0,0
+2020100556,Ahmad Safitri,FITK,PGMI,2020,3.2,0,146,Skripsi Selesai,16,45,1,0
+2021100557,Andi Permata,FITK,PAI,2021,2.55,2,134,Judul ACC,4,53,1,0
+2018100558,Wahyu Anggraini,FEBI,Akuntansi Syariah,2018,3.81,2,148,Skripsi Selesai,13,41,1,0
+2018100559,Salma Maharani,FITK,PAI,2018,2.98,3,121,Belum,10,65,0,0
+2020100560,Dimas Wibowo,FST,Biologi,2020,3.29,0,148,Semhas,14,45,1,0
+2018100561,Dian Prasetyo,FST,Biologi,2018,3.42,1,149,Semhas,14,40,1,0
+2019100562,Dian Setiawan,FST,Biologi,2019,3.2,0,148,Semhas,13,42,1,0
+2021100563,Dimas Kusuma,FST,Sistem Informasi,2021,3.73,1,146,Semhas,13,46,1,0
+2018100564,Rendi Saputra,FEBI,Perbankan Syariah,2018,2.63,2,124,Judul ACC,10,64,1,0
+2020100565,Faisal Puspita,FEBI,Akuntansi Syariah,2020,3.13,2,149,Skripsi Selesai,13,46,1,0
+2021100566,Laila Ramadhani,FITK,PAI,2021,2.59,5,127,Belum,2,64,0,0
+2020100567,Salma Nugroho,FST,Kimia,2020,3.75,2,145,Skripsi Selesai,18,40,1,0
+2020100568,Wulan Firmansyah,FITK,PAI,2020,2.72,1,123,Belum,5,63,0,0
+2018100569,Indah Ramadhan,FST,Biologi,2018,3.56,0,144,Semhas,18,42,0,0
+2021100570,Mega Gunawan,FITK,PAI,2021,2.67,2,127,Sempro,8,54,1,0
+2018100571,Dewi Permata,FEBI,Akuntansi Syariah,2018,3.13,0,149,Semhas,18,40,1,0
+2019100572,Dewi Setiawan,FST,Biologi,2019,2.29,5,125,Belum,7,68,0,0
+2021100573,Ayu Prasetyo,FEBI,Akuntansi Syariah,2021,3.12,0,147,Semhas,16,47,1,0
+2018100574,Laila Suryadi,FST,Biologi,2018,3.48,1,144,Semhas,12,42,1,0
+2021100575,Hadi Ramadhan,FITK,PGMI,2021,3.8,0,149,Skripsi Selesai,11,44,1,0
+2020100576,Wulan Saputra,FEBI,Akuntansi Syariah,2020,3.7,2,149,Semhas,18,40,0,0
+2018100577,Eko Maharani,FITK,PGMI,2018,3.43,0,146,Skripsi Selesai,15,47,1,0
+2018100578,Salma Setiawan,FST,Kimia,2018,3.07,3,131,Belum,11,68,0,0
+2020100579,Fitri Hakim,FITK,PAI,2020,3.29,1,146,Skripsi Selesai,18,44,1,0
+2021100580,Rendi Safitri,FST,Kimia,2021,3.62,2,145,Semhas,16,42,1,0
+2020100581,Dewi Safitri,FEBI,Akuntansi Syariah,2020,3.67,0,144,Skripsi Selesai,14,42,1,0
+2018100582,Dimas Maharani,FST,Sistem Informasi,2018,3.62,0,148,Skripsi Selesai,18,43,1,0
+2019100583,Wahyu Pratama,FST,Biologi,2019,2.37,1,137,Belum,10,67,1,0
+2019100584,Bayu Hakim,FST,Sistem Informasi,2019,3.06,2,147,Skripsi Selesai,10,44,1,0
+2021100585,Eko Pratama,FST,Biologi,2021,2.95,6,142,Sempro,4,70,0,0
+2018100586,Budi Prasetyo,FST,Sistem Informasi,2018,3.28,1,145,Semhas,18,40,1,0
+2021100587,Indah Ramadhani,FEBI,Akuntansi Syariah,2021,3.52,0,145,Semhas,15,41,1,0
+2018100588,Dian Puspita,FITK,PGMI,2018,2.83,2,139,Sempro,10,65,0,0
+2020100589,Fitri Suryadi,FEBI,Perbankan Syariah,2020,3.07,2,145,Skripsi Selesai,11,40,1,0
+2020100590,Eko Permata,FST,Sistem Informasi,2020,3.29,1,149,Skripsi Selesai,15,41,1,0
+2020100591,Rendi Puspita,FST,Sistem Informasi,2020,3.17,2,149,Semhas,13,42,1,0
+2018100592,Zahra Safitri,FITK,PAI,2018,3.6,2,145,Semhas,14,41,1,0
+2019100593,Fajar Permata,FITK,PAI,2019,2.38,2,128,Belum,2,64,0,0
+2019100594,Ilham Kurniawan,FEBI,Perbankan Syariah,2019,3.27,1,148,Skripsi Selesai,13,40,1,0
+2020100595,Muhammad Kurniawan,FST,Sistem Informasi,2020,3.15,2,146,Skripsi Selesai,15,42,1,0
+2021100596,Dimas Ramadhan,FST,Biologi,2021,3.77,1,149,Skripsi Selesai,18,44,1,0
+2021100597,Amira Maharani,FITK,PAI,2021,2.58,7,136,Belum,10,52,1,0
+2020100598,Dimas Kurniawan,FST,Biologi,2020,2.6,5,133,Sempro,11,54,1,0
+2021100599,Aulia Wibowo,FEBI,Akuntansi Syariah,2021,2.75,3,141,Belum,3,51,0,0
+2021100600,Lestari Nugroho,FST,Biologi,2021,3.37,4,134,Belum,5,57,0,0
+2020100601,Rina Ramadhani,FITK,PAI,2020,3.59,0,146,Semhas,18,40,1,0
+2019100602,Indah Kurniawan,FITK,PAI,2019,2.31,7,136,Belum,6,71,0,0
+2020100603,Laila Suryadi,FEBI,Akuntansi Syariah,2020,2.02,7,120,Judul ACC,10,62,0,0
+2018100604,Arif Kusuma,FITK,PAI,2018,3.91,2,148,Semhas,11,42,1,0
+2019100605,Irfan Anggraini,FST,Biologi,2019,3.01,2,135,Belum,8,58,0,0
+2019100606,Rendi Ramadhani,FST,Kimia,2019,3.23,3,132,Belum,9,62,0,0
+2020100607,Faisal Safitri,FITK,PGMI,2020,3.11,3,133,Sempro,9,67,0,0
+2019100608,Hadi Maharani,FST,Biologi,2019,3.92,1,146,Skripsi Selesai,18,46,1,0
+2018100609,Lestari Puspita,FITK,PGMI,2018,3.37,5,128,Belum,3,69,0,0
+2019100610,Budi Utami,FITK,PAI,2019,2.37,4,125,Sempro,11,56,0,0
+2021100611,Budi Hakim,FST,Sistem Informasi,2021,3.14,2,147,Semhas,11,41,1,0
+2020100612,Ahmad Kusuma,FST,Kimia,2020,3.44,0,148,Semhas,13,45,1,0
+2021100613,Ilham Anggraini,FITK,PGMI,2021,3.47,2,144,Semhas,16,42,1,0
+2019100614,Muhammad Hidayat,FEBI,Perbankan Syariah,2019,3.41,1,149,Skripsi Selesai,14,47,0,0
+2018100615,Faisal Pratama,FEBI,Akuntansi Syariah,2018,3.19,0,145,Semhas,16,42,1,0
+2018100616,Irfan Fadillah,FEBI,Perbankan Syariah,2018,2.67,4,124,Judul ACC,2,52,0,0
+2021100617,Agus Santoso,FST,Biologi,2021,3.52,2,144,Skripsi Selesai,14,44,1,0
+2020100618,Wahyu Hidayat,FST,Sistem Informasi,2020,3.87,0,149,Skripsi Selesai,16,47,1,0
+2018100619,Galih Ramadhan,FITK,PAI,2018,3.35,1,145,Semhas,16,47,1,0
+2018100620,Budi Ramadhani,FITK,PAI,2018,3.9,1,146,Skripsi Selesai,12,46,1,0
+2019100621,Zahra Kusuma,FEBI,Perbankan Syariah,2019,3.79,2,144,Semhas,16,47,1,0
+2020100622,Hendra Wijaya,FEBI,Akuntansi Syariah,2020,3.01,0,148,Skripsi Selesai,14,46,1,0
+2018100623,Ratna Pratama,FST,Kimia,2018,2.58,7,132,Belum,2,71,0,0
+2021100624,Salma Wibowo,FITK,PAI,2021,2.8,4,137,Sempro,7,70,0,0
+2018100625,Dimas Handayani,FST,Kimia,2018,3.41,1,146,Skripsi Selesai,19,41,1,0
+2020100626,Dian Hakim,FITK,PAI,2020,3.22,0,145,Skripsi Selesai,16,46,1,0
+2020100627,Wulan Puspita,FITK,PGMI,2020,3.23,2,149,Semhas,17,47,1,0
+2020100628,Fitri Laksono,FST,Sistem Informasi,2020,3.42,1,144,Semhas,12,42,1,0
+2019100629,Agus Laksono,FEBI,Akuntansi Syariah,2019,3.75,0,145,Semhas,11,42,1,0
+2018100630,Putri Ramadhan,FEBI,Akuntansi Syariah,2018,2.95,7,132,Belum,2,69,0,0
+2021100631,Faisal Firmansyah,FST,Sistem Informasi,2021,2.66,2,136,Sempro,8,61,0,0
+2018100632,Laila Kusuma,FST,Biologi,2018,3.02,2,136,Sempro,8,69,0,0
+2018100633,Ayu Suryadi,FEBI,Akuntansi Syariah,2018,3.79,0,146,Skripsi Selesai,12,46,1,0
+2018100634,Mega Saputra,FEBI,Akuntansi Syariah,2018,3.03,4,135,Belum,10,70,0,0
+2021100635,Wahyu Puspita,FEBI,Perbankan Syariah,2021,3.13,5,144,Belum,7,64,0,0
+2018100636,Laila Cahyani,FST,Biologi,2018,3.33,0,149,Skripsi Selesai,12,42,1,0
+2019100637,Aulia Nugroho,FITK,PGMI,2019,3.48,2,148,Semhas,18,47,1,0
+2019100638,Wulan Anggraini,FST,Biologi,2019,2.31,6,125,Judul ACC,10,56,0,0
+2021100639,Hadi Utami,FST,Kimia,2021,2.82,1,132,Judul ACC,3,50,1,0
+2018100640,Eko Maharani,FST,Biologi,2018,2.65,5,129,Sempro,4,67,0,0
+2020100641,Hadi Handayani,FITK,PGMI,2020,3.37,2,149,Semhas,13,42,1,0
+2021100642,Galih Permata,FITK,PAI,2021,2.99,3,130,Judul ACC,3,65,0,0
+2018100643,Zahra Hakim,FITK,PGMI,2018,3.8,0,144,Semhas,13,47,1,0
+2018100644,Nur Saputra,FST,Sistem Informasi,2018,3.78,0,149,Semhas,16,47,1,0
+2019100645,Dian Saputra,FST,Sistem Informasi,2019,2.02,3,131,Belum,8,57,0,0
+2020100646,Sari Hakim,FST,Sistem Informasi,2020,3.12,1,135,Sempro,8,51,1,0
+2018100647,Wulan Handayani,FST,Sistem Informasi,2018,3.33,5,140,Belum,7,58,0,1
+2021100648,Andi Prasetyo,FEBI,Perbankan Syariah,2021,3.72,1,146,Semhas,18,47,1,0
+2018100649,Faisal Suryadi,FEBI,Perbankan Syariah,2018,3.42,1,147,Semhas,10,41,1,0
+2019100650,Dimas Wibowo,FEBI,Perbankan Syariah,2019,3.44,2,145,Semhas,10,47,1,0
+2019100651,Ayu Susanto,FST,Kimia,2019,2.4,6,122,Judul ACC,2,61,0,0
+2021100652,Lestari Utami,FEBI,Akuntansi Syariah,2021,3.69,0,146,Skripsi Selesai,13,46,1,0
+2019100653,Siti Suryadi,FITK,PAI,2019,3.78,2,147,Semhas,16,46,1,0
+2019100654,Zahra Puspita,FST,Sistem Informasi,2019,3.16,4,131,Judul ACC,2,56,0,0
+2018100655,Budi Syahputra,FST,Kimia,2018,3.26,0,148,Semhas,12,46,1,0
+2018100656,Dewi Permata,FST,Biologi,2018,3.29,6,144,Judul ACC,9,62,0,0
+2020100657,Faisal Syahputra,FST,Kimia,2020,3.74,2,148,Semhas,15,41,1,0
+2019100658,Rizki Puspita,FITK,PGMI,2019,3.22,5,125,Belum,5,60,0,0
+2020100659,Hadi Saputra,FST,Sistem Informasi,2020,3.2,5,129,Judul ACC,4,61,0,1
+2020100660,Rizki Gunawan,FITK,PGMI,2020,3.04,0,148,Skripsi Selesai,10,42,1,0
+2021100661,Ilham Utami,FITK,PAI,2021,3.27,6,130,Sempro,6,51,0,0
+2019100662,Sari Prasetyo,FST,Biologi,2019,3.76,1,144,Semhas,13,47,1,0
+2020100663,Muhammad Utami,FITK,PGMI,2020,2.93,3,122,Judul ACC,6,69,1,0
+2018100664,Galih Firmansyah,FITK,PGMI,2018,3.58,0,148,Semhas,12,42,1,0
+2019100665,Andi Pratama,FITK,PAI,2019,2.58,4,135,Sempro,4,71,1,0
+2021100666,Aulia Setiawan,FST,Biologi,2021,3.37,0,146,Skripsi Selesai,14,42,0,0
+2018100667,Aulia Wijaya,FEBI,Akuntansi Syariah,2018,2.97,1,129,Belum,5,54,0,0
+2018100668,Nisa Fadillah,FST,Biologi,2018,3.95,0,145,Skripsi Selesai,16,45,1,0
+2019100669,Nur Santoso,FEBI,Perbankan Syariah,2019,3.93,0,144,Semhas,18,40,1,0
+2019100670,Nur Utami,FST,Kimia,2019,3.16,2,147,Skripsi Selesai,10,46,1,0
+2021100671,Bayu Utami,FEBI,Perbankan Syariah,2021,2.68,7,136,Judul ACC,3,68,0,0
+2019100672,Mega Wijaya,FST,Biologi,2019,2.91,3,134,Judul ACC,9,70,1,0
+2021100673,Arif Nugroho,FITK,PAI,2021,2.8,2,132,Belum,3,53,0,0
+2018100674,Rendi Ramadhani,FITK,PGMI,2018,3.92,1,146,Semhas,17,43,0,0
+2021100675,Galih Ramadhani,FST,Biologi,2021,3.7,0,145,Semhas,10,47,1,0
+2021100676,Yoga Laksono,FITK,PAI,2021,3.32,6,130,Sempro,8,64,0,0
+2018100677,Sari Hakim,FITK,PAI,2018,3.03,3,140,Judul ACC,8,57,0,0
+2020100678,Dewi Laksono,FITK,PGMI,2020,3.22,0,144,Semhas,17,46,1,0
+2020100679,Hadi Setiawan,FST,Kimia,2020,2.19,4,126,Judul ACC,6,71,0,0
+2021100680,Wahyu Maharani,FST,Biologi,2021,3.28,6,138,Belum,3,66,1,0
+2020100681,Sari Suryadi,FITK,PGMI,2020,3.23,1,149,Semhas,17,41,1,0
+2021100682,Ilham Prasetyo,FEBI,Perbankan Syariah,2021,3.15,2,148,Semhas,18,47,1,0
+2021100683,Siti Santoso,FEBI,Akuntansi Syariah,2021,3.28,2,149,Semhas,17,44,1,0
+2019100684,Zahra Maulana,FST,Sistem Informasi,2019,3.83,0,147,Semhas,13,44,1,0
+2019100685,Putri Ramadhan,FST,Sistem Informasi,2019,2.22,6,143,Sempro,9,71,0,0
+2019100686,Hendra Cahyani,FST,Sistem Informasi,2019,3.3,1,149,Semhas,14,47,1,0
+2019100687,Bayu Syahputra,FST,Sistem Informasi,2019,2.46,3,131,Judul ACC,8,65,0,0
+2018100688,Siti Safitri,FITK,PAI,2018,3.31,0,145,Skripsi Selesai,14,47,0,0
+2019100689,Arif Hakim,FEBI,Akuntansi Syariah,2019,3.73,1,146,Semhas,17,40,1,0
+2020100690,Fitri Setiawan,FEBI,Akuntansi Syariah,2020,3.04,2,148,Semhas,10,47,1,0
+2018100691,Wahyu Maharani,FITK,PGMI,2018,2.02,5,137,Belum,10,60,0,0
+2021100692,Budi Suryadi,FITK,PGMI,2021,2.99,1,122,Sempro,3,64,0,0
+2020100693,Faisal Maulana,FST,Kimia,2020,2.62,6,127,Belum,2,65,0,0
+2018100694,Ayu Anggraini,FST,Biologi,2018,3.74,1,149,Skripsi Selesai,15,43,1,0
+2021100695,Rina Laksono,FITK,PAI,2021,3.37,2,149,Semhas,15,47,1,0
+2021100696,Putri Hakim,FEBI,Akuntansi Syariah,2021,3.85,2,148,Skripsi Selesai,15,41,1,0
+2021100697,Zahra Gunawan,FITK,PAI,2021,3.93,2,149,Skripsi Selesai,18,45,1,0
+2019100698,Dewi Setiawan,FEBI,Akuntansi Syariah,2019,3.94,2,147,Skripsi Selesai,10,42,1,0
+2020100699,Wulan Ramadhan,FITK,PAI,2020,3.34,0,144,Semhas,14,41,1,0
+2021100700,Putri Prasetyo,FST,Sistem Informasi,2021,3.26,0,148,Semhas,19,41,1,0
+2018100701,Wahyu Ramadhani,FST,Sistem Informasi,2018,3.13,6,123,Belum,2,49,0,0
+2020100702,Rina Safitri,FITK,PAI,2020,3.29,1,146,Skripsi Selesai,16,45,1,0
+2021100703,Muhammad Prasetyo,FITK,PAI,2021,3.24,2,148,Skripsi Selesai,16,44,1,0
+2018100704,Dewi Ramadhani,FITK,PGMI,2018,3.05,7,121,Judul ACC,7,66,1,0
+2020100705,Wulan Gunawan,FST,Sistem Informasi,2020,4.0,1,148,Skripsi Selesai,11,44,1,0
+2020100706,Hendra Kurniawan,FST,Kimia,2020,3.2,2,144,Skripsi Selesai,17,42,1,0
+2021100707,Rendi Permata,FST,Biologi,2021,2.7,4,140,Belum,8,68,0,0
+2019100708,Muhammad Setiawan,FITK,PGMI,2019,3.44,1,144,Skripsi Selesai,12,42,1,0
+2019100709,Galih Fadillah,FITK,PGMI,2019,3.34,0,148,Skripsi Selesai,18,40,1,0
+2021100710,Yoga Gunawan,FST,Kimia,2021,3.17,0,146,Semhas,17,41,1,0
+2019100711,Yoga Prasetyo,FEBI,Perbankan Syariah,2019,3.57,2,144,Skripsi Selesai,10,47,1,0
+2019100712,Fitri Safitri,FEBI,Akuntansi Syariah,2019,2.85,7,143,Sempro,7,70,0,0
+2019100713,Rizki Anggraini,FEBI,Akuntansi Syariah,2019,3.75,2,149,Skripsi Selesai,17,40,1,0
+2018100714,Bayu Fadillah,FST,Biologi,2018,3.35,0,148,Skripsi Selesai,12,41,1,0
+2020100715,Nisa Cahyani,FITK,PGMI,2020,3.64,2,144,Semhas,15,42,1,0
+2021100716,Agus Fadillah,FITK,PAI,2021,3.85,2,148,Semhas,12,43,1,0
+2021100717,Galih Handayani,FITK,PGMI,2021,3.91,1,148,Semhas,13,41,1,0
+2021100718,Rizki Maharani,FST,Sistem Informasi,2021,3.35,1,146,Skripsi Selesai,19,43,1,0
+2020100719,Nur Cahyani,FITK,PAI,2020,3.31,0,145,Skripsi Selesai,11,47,1,0
+2021100720,Budi Kurniawan,FITK,PAI,2021,3.98,1,147,Skripsi Selesai,15,43,1,0
+2020100721,Siti Kusuma,FEBI,Akuntansi Syariah,2020,3.16,2,149,Skripsi Selesai,18,46,1,0
+2019100722,Siti Hakim,FEBI,Perbankan Syariah,2019,3.01,1,145,Skripsi Selesai,18,41,0,0
+2021100723,Salma Prasetyo,FITK,PAI,2021,2.87,3,143,Sempro,6,51,0,0
+2019100724,Galih Cahyani,FST,Biologi,2019,3.18,3,131,Sempro,10,69,0,0
+2021100725,Budi Syahputra,FITK,PAI,2021,3.4,2,145,Skripsi Selesai,13,43,0,0
+2020100726,Muhammad Fadillah,FST,Kimia,2020,3.3,0,149,Semhas,18,41,1,0
+2019100727,Ahmad Ramadhan,FITK,PAI,2019,2.91,4,136,Belum,5,70,0,0
+2018100728,Laila Hakim,FEBI,Perbankan Syariah,2018,2.8,6,134,Belum,11,62,0,0
+2021100729,Wahyu Saputra,FST,Kimia,2021,2.95,1,124,Belum,7,65,0,0
+2020100730,Ilham Safitri,FST,Sistem Informasi,2020,3.73,2,145,Semhas,14,43,1,0
+2020100731,Dewi Cahyani,FST,Kimia,2020,3.66,2,145,Skripsi Selesai,19,40,1,0
+2021100732,Sari Wibowo,FEBI,Perbankan Syariah,2021,3.83,0,148,Skripsi Selesai,19,44,1,0
+2018100733,Eko Setiawan,FITK,PGMI,2018,3.12,0,149,Skripsi Selesai,14,40,1,0
+2020100734,Putri Maulana,FST,Kimia,2020,3.74,2,149,Skripsi Selesai,16,41,1,0
+2018100735,Wulan Fadillah,FST,Sistem Informasi,2018,3.3,0,148,Skripsi Selesai,15,43,1,0
+2019100736,Indah Pratama,FEBI,Perbankan Syariah,2019,2.05,2,140,Judul ACC,9,63,0,0
+2019100737,Ahmad Maharani,FST,Biologi,2019,3.05,0,149,Semhas,17,44,1,0
+2020100738,Rina Nugroho,FITK,PAI,2020,3.14,1,149,Skripsi Selesai,19,44,0,0
+2020100739,Faisal Hidayat,FEBI,Perbankan Syariah,2020,2.72,5,135,Sempro,9,63,0,0
+2018100740,Fajar Nugroho,FEBI,Akuntansi Syariah,2018,3.21,0,149,Semhas,10,47,1,0
+2019100741,Faisal Prasetyo,FEBI,Perbankan Syariah,2019,2.85,6,134,Belum,9,63,0,0
+2019100742,Arif Kusuma,FST,Sistem Informasi,2019,3.17,7,140,Belum,9,51,0,0
+2021100743,Dimas Handayani,FST,Kimia,2021,3.93,0,144,Semhas,11,41,1,0
+2020100744,Ayu Anggraini,FST,Kimia,2020,3.41,1,146,Skripsi Selesai,11,41,1,0
+2021100745,Andi Laksono,FST,Biologi,2021,3.71,0,147,Skripsi Selesai,16,46,1,0
+2020100746,Faisal Pratama,FST,Sistem Informasi,2020,2.07,3,136,Judul ACC,4,67,0,0
+2021100747,Fitri Puspita,FEBI,Perbankan Syariah,2021,3.4,0,148,Skripsi Selesai,10,46,1,0
+2020100748,Eko Prasetyo,FEBI,Akuntansi Syariah,2020,2.67,4,132,Judul ACC,7,62,0,0
+2018100749,Rendi Suryadi,FST,Biologi,2018,3.4,2,147,Semhas,13,44,1,0
+2019100750,Laila Wibowo,FST,Kimia,2019,3.88,2,146,Skripsi Selesai,15,47,1,0
+2021100751,Wahyu Prasetyo,FST,Sistem Informasi,2021,2.39,7,132,Judul ACC,3,56,0,0
+2020100752,Fitri Prasetyo,FST,Sistem Informasi,2020,3.37,2,144,Sempro,4,58,0,0
+2019100753,Laila Anggraini,FITK,PGMI,2019,3.68,0,147,Skripsi Selesai,11,42,0,0
+2019100754,Fitri Cahyani,FST,Sistem Informasi,2019,3.83,1,145,Semhas,13,44,0,0
+2020100755,Mega Hidayat,FEBI,Akuntansi Syariah,2020,3.43,2,145,Semhas,18,44,0,0
+2019100756,Nisa Syahputra,FST,Kimia,2019,3.33,2,146,Semhas,19,42,0,0
+2020100757,Lestari Cahyani,FST,Biologi,2020,3.45,4,136,Judul ACC,10,67,0,0
+2018100758,Arif Wibowo,FST,Sistem Informasi,2018,3.23,3,141,Sempro,2,68,0,0
+2019100759,Amira Hidayat,FST,Kimia,2019,2.4,3,129,Sempro,4,57,0,0
+2021100760,Agus Cahyani,FEBI,Perbankan Syariah,2021,3.46,1,144,Skripsi Selesai,18,40,1,0
+2020100761,Budi Ramadhani,FST,Sistem Informasi,2020,3.89,0,147,Semhas,16,45,1,0
+2018100762,Dewi Utami,FST,Biologi,2018,3.17,2,144,Skripsi Selesai,19,45,1,0
+2019100763,Salma Utami,FST,Sistem Informasi,2019,3.39,2,144,Skripsi Selesai,18,45,1,0
+2020100764,Nisa Permata,FITK,PAI,2020,2.24,3,130,Belum,6,69,0,0
+2019100765,Bayu Pratama,FITK,PGMI,2019,2.2,6,121,Sempro,10,58,0,0
+2019100766,Wahyu Cahyani,FST,Kimia,2019,3.04,0,146,Skripsi Selesai,11,42,1,0
+2018100767,Eko Santoso,FST,Sistem Informasi,2018,3.42,1,131,Belum,11,60,0,0
+2021100768,Ayu Gunawan,FEBI,Perbankan Syariah,2021,3.97,1,145,Semhas,17,46,1,0
+2020100769,Dewi Wibowo,FEBI,Perbankan Syariah,2020,3.55,0,149,Semhas,10,46,1,0
+2018100770,Ilham Kusuma,FST,Sistem Informasi,2018,3.26,0,145,Skripsi Selesai,13,43,1,0
+2019100771,Galih Ramadhan,FST,Sistem Informasi,2019,3.87,1,149,Skripsi Selesai,19,46,1,0
+2018100772,Yoga Saputra,FST,Kimia,2018,3.14,5,122,Belum,5,63,0,0
+2019100773,Mega Ramadhani,FST,Kimia,2019,3.22,0,148,Skripsi Selesai,16,43,1,0
+2018100774,Putri Syahputra,FITK,PAI,2018,3.27,1,149,Semhas,11,44,1,0
+2019100775,Dimas Maharani,FST,Sistem Informasi,2019,3.39,2,145,Skripsi Selesai,15,44,1,0
+2021100776,Aulia Ramadhani,FEBI,Akuntansi Syariah,2021,3.34,4,128,Belum,8,67,0,0
+2020100777,Amira Prasetyo,FEBI,Perbankan Syariah,2020,3.31,7,144,Judul ACC,5,57,0,0
+2021100778,Salma Utami,FITK,PGMI,2021,2.6,4,142,Belum,6,70,0,0
+2019100779,Wulan Cahyani,FEBI,Akuntansi Syariah,2019,3.99,0,145,Semhas,18,41,1,0
+2020100780,Fitri Syahputra,FITK,PAI,2020,3.47,6,122,Judul ACC,10,69,0,0
+2018100781,Ilham Wibowo,FST,Kimia,2018,3.48,2,139,Judul ACC,11,50,0,0
+2019100782,Wulan Santoso,FEBI,Akuntansi Syariah,2019,3.56,1,148,Skripsi Selesai,17,40,1,0
+2020100783,Ahmad Cahyani,FITK,PAI,2020,3.78,1,145,Semhas,10,40,1,0
+2020100784,Sari Kusuma,FITK,PGMI,2020,2.44,4,140,Sempro,11,55,0,0
+2019100785,Putri Pratama,FEBI,Perbankan Syariah,2019,2.77,3,130,Sempro,9,66,1,0
+2020100786,Rizki Handayani,FITK,PGMI,2020,2.2,3,129,Sempro,2,70,0,0
+2019100787,Ratna Safitri,FST,Kimia,2019,2.01,6,139,Belum,7,58,0,0
+2021100788,Hendra Hidayat,FEBI,Akuntansi Syariah,2021,2.49,1,141,Judul ACC,11,63,0,0
+2018100789,Rina Utami,FST,Sistem Informasi,2018,2.32,1,139,Sempro,3,59,0,0
+2020100790,Nisa Wijaya,FITK,PGMI,2020,2.51,2,144,Belum,3,60,0,0
+2021100791,Fitri Setiawan,FST,Sistem Informasi,2021,3.03,1,144,Skripsi Selesai,11,47,1,0
+2021100792,Arif Anggraini,FEBI,Perbankan Syariah,2021,3.78,2,147,Skripsi Selesai,13,47,1,0
+2019100793,Nur Fadillah,FITK,PGMI,2019,3.66,1,145,Semhas,14,43,1,0
+2021100794,Mega Saputra,FEBI,Perbankan Syariah,2021,3.5,1,149,Skripsi Selesai,14,41,1,0
+2021100795,Budi Wijaya,FEBI,Perbankan Syariah,2021,3.92,1,149,Skripsi Selesai,13,44,0,0
+2021100796,Nur Safitri,FEBI,Akuntansi Syariah,2021,3.18,5,123,Sempro,9,49,0,0
+2018100797,Agus Gunawan,FEBI,Akuntansi Syariah,2018,3.42,3,142,Sempro,6,52,0,0
+2018100798,Irfan Hakim,FEBI,Perbankan Syariah,2018,2.89,7,133,Belum,7,60,0,0
+2021100799,Agus Ramadhan,FEBI,Perbankan Syariah,2021,3.26,5,126,Sempro,2,57,0,0
+2019100800,Hendra Setiawan,FEBI,Perbankan Syariah,2019,2.97,5,139,Judul ACC,8,56,0,0
+2021100801,Salma Ramadhan,FITK,PAI,2021,2.18,1,140,Sempro,4,65,1,0
+2021100802,Aulia Cahyani,FST,Biologi,2021,3.01,2,148,Semhas,13,42,1,0
+2018100803,Fajar Saputra,FST,Biologi,2018,3.09,0,149,Skripsi Selesai,11,44,0,0
+2018100804,Wulan Maulana,FITK,PGMI,2018,3.24,2,144,Semhas,13,43,1,0
+2020100805,Ratna Prasetyo,FST,Sistem Informasi,2020,3.83,1,146,Semhas,15,41,1,0
+2021100806,Muhammad Ramadhani,FST,Kimia,2021,2.87,1,140,Belum,2,65,0,0
+2019100807,Hadi Prasetyo,FST,Kimia,2019,3.02,5,135,Sempro,4,49,1,0
+2020100808,Aulia Susanto,FITK,PAI,2020,3.0,4,131,Judul ACC,5,61,0,0
+2021100809,Siti Saputra,FST,Kimia,2021,3.31,6,138,Sempro,7,61,0,0
+2020100810,Ratna Pratama,FITK,PGMI,2020,3.03,1,147,Skripsi Selesai,13,46,1,0
+2018100811,Laila Saputra,FST,Sistem Informasi,2018,2.35,4,127,Belum,11,64,1,0
+2020100812,Andi Santoso,FEBI,Perbankan Syariah,2020,3.59,0,147,Skripsi Selesai,17,42,1,0
+2021100813,Nur Fadillah,FEBI,Akuntansi Syariah,2021,3.59,2,149,Skripsi Selesai,19,41,1,0
+2020100814,Budi Suryadi,FST,Kimia,2020,2.78,3,125,Sempro,5,54,0,0
+2018100815,Nur Setiawan,FEBI,Perbankan Syariah,2018,3.35,3,139,Belum,7,63,0,0
+2021100816,Wahyu Hidayat,FEBI,Akuntansi Syariah,2021,3.91,0,147,Semhas,19,45,0,0
+2019100817,Amira Ramadhan,FST,Kimia,2019,3.94,0,149,Skripsi Selesai,14,47,1,0
+2021100818,Bayu Puspita,FEBI,Akuntansi Syariah,2021,3.77,1,149,Skripsi Selesai,18,43,1,0
+2019100819,Hadi Firmansyah,FST,Kimia,2019,3.4,7,133,Sempro,11,59,0,0
+2021100820,Nur Safitri,FST,Biologi,2021,2.38,7,137,Belum,10,70,0,0
+2018100821,Wulan Syahputra,FST,Kimia,2018,3.51,1,146,Skripsi Selesai,10,42,1,0
+2021100822,Rizki Maulana,FEBI,Perbankan Syariah,2021,3.94,0,149,Semhas,17,40,1,0
+2020100823,Faisal Prasetyo,FST,Sistem Informasi,2020,3.61,0,149,Skripsi Selesai,13,41,1,0
+2019100824,Dewi Ramadhan,FST,Sistem Informasi,2019,3.41,2,149,Semhas,10,41,1,0
+2018100825,Mega Wijaya,FEBI,Akuntansi Syariah,2018,3.48,2,148,Semhas,11,45,1,0
+2020100826,Dewi Maulana,FST,Biologi,2020,3.13,0,147,Semhas,11,43,1,0
+2018100827,Arif Safitri,FITK,PGMI,2018,3.05,4,120,Judul ACC,8,66,0,0
+2018100828,Lestari Wijaya,FST,Kimia,2018,3.12,2,147,Semhas,11,43,1,0
+2020100829,Arif Suryadi,FST,Biologi,2020,2.89,1,137,Sempro,4,63,1,0
+2020100830,Budi Maulana,FITK,PAI,2020,3.6,0,149,Skripsi Selesai,19,47,1,0
+2020100831,Siti Firmansyah,FITK,PGMI,2020,3.2,1,146,Skripsi Selesai,11,43,1,0
+2021100832,Laila Permata,FITK,PAI,2021,3.18,5,126,Belum,2,71,0,0
+2019100833,Dian Permata,FST,Kimia,2019,3.72,1,146,Semhas,14,41,1,0
+2020100834,Bayu Kurniawan,FST,Biologi,2020,2.02,2,120,Sempro,11,53,0,0
+2021100835,Dewi Susanto,FST,Kimia,2021,2.03,1,141,Belum,6,60,0,0
+2020100836,Mega Cahyani,FEBI,Perbankan Syariah,2020,3.57,0,145,Semhas,13,46,1,0
+2018100837,Ahmad Hidayat,FST,Biologi,2018,3.13,2,146,Semhas,11,43,1,0
+2019100838,Arif Utami,FST,Kimia,2019,3.44,2,145,Semhas,13,42,1,0
+2019100839,Wulan Pratama,FST,Kimia,2019,3.5,1,145,Skripsi Selesai,15,41,1,0
+2018100840,Andi Nugroho,FITK,PGMI,2018,3.01,2,149,Semhas,16,43,1,0
+2021100841,Rina Pratama,FST,Sistem Informasi,2021,3.63,0,145,Skripsi Selesai,15,47,1,0
+2018100842,Fajar Kurniawan,FST,Kimia,2018,3.15,3,129,Judul ACC,8,63,0,0
+2020100843,Indah Nugroho,FITK,PGMI,2020,3.16,2,145,Skripsi Selesai,12,45,1,0
+2021100844,Wulan Laksono,FEBI,Perbankan Syariah,2021,3.51,2,146,Skripsi Selesai,17,47,1,0
+2020100845,Wahyu Saputra,FITK,PAI,2020,3.47,2,148,Semhas,12,44,1,0
+2021100846,Siti Prasetyo,FST,Kimia,2021,3.57,0,147,Skripsi Selesai,14,40,1,0
+2020100847,Zahra Laksono,FST,Kimia,2020,3.04,0,149,Skripsi Selesai,17,40,1,0
+2018100848,Mega Laksono,FEBI,Akuntansi Syariah,2018,3.33,1,144,Semhas,18,41,1,0
+2021100849,Andi Anggraini,FITK,PAI,2021,3.19,6,135,Belum,10,52,0,0
+2018100850,Budi Kusuma,FST,Kimia,2018,3.69,0,146,Skripsi Selesai,18,41,1,0
+2019100851,Galih Saputra,FST,Biologi,2019,3.55,1,146,Semhas,18,43,1,0
+2020100852,Fitri Santoso,FST,Kimia,2020,3.77,0,147,Skripsi Selesai,10,43,1,0
+2019100853,Ilham Wijaya,FST,Biologi,2019,2.06,2,127,Judul ACC,7,64,0,0
+2021100854,Irfan Hakim,FEBI,Perbankan Syariah,2021,3.39,0,148,Semhas,18,43,0,0
+2019100855,Nisa Setiawan,FST,Biologi,2019,2.31,2,142,Sempro,3,63,0,0
+2020100856,Sari Saputra,FEBI,Akuntansi Syariah,2020,2.66,7,144,Sempro,8,59,0,0
+2020100857,Siti Kusuma,FST,Biologi,2020,2.36,6,133,Judul ACC,7,61,0,0
+2021100858,Aulia Prasetyo,FITK,PGMI,2021,3.63,2,149,Skripsi Selesai,16,47,1,0
+2019100859,Fitri Fadillah,FITK,PGMI,2019,3.81,2,144,Semhas,12,43,1,0
+2020100860,Yoga Susanto,FST,Sistem Informasi,2020,3.18,0,145,Semhas,12,41,1,0
+2020100861,Hendra Fadillah,FEBI,Perbankan Syariah,2020,3.55,0,149,Skripsi Selesai,16,43,0,0
+2019100862,Rizki Safitri,FST,Biologi,2019,3.63,2,147,Skripsi Selesai,17,43,0,0
+2020100863,Rina Saputra,FST,Biologi,2020,3.32,5,144,Sempro,10,49,0,0
+2019100864,Nur Maulana,FST,Biologi,2019,3.67,2,146,Semhas,16,47,1,0
+2019100865,Ayu Saputra,FEBI,Akuntansi Syariah,2019,2.52,7,120,Belum,6,55,0,0
+2020100866,Sari Ramadhani,FITK,PAI,2020,3.22,2,146,Skripsi Selesai,19,46,1,0
+2019100867,Galih Fadillah,FST,Kimia,2019,3.7,2,144,Skripsi Selesai,14,44,1,0
+2018100868,Fitri Utami,FEBI,Perbankan Syariah,2018,3.1,5,132,Judul ACC,2,71,0,0
+2021100869,Bayu Suryadi,FEBI,Akuntansi Syariah,2021,3.42,0,147,Semhas,18,41,0,0
+2018100870,Dewi Hidayat,FEBI,Perbankan Syariah,2018,3.42,2,144,Semhas,15,45,1,0
+2018100871,Muhammad Susanto,FST,Biologi,2018,3.1,2,148,Semhas,12,40,1,0
+2021100872,Hadi Syahputra,FEBI,Akuntansi Syariah,2021,3.71,0,148,Semhas,12,45,1,0
+2018100873,Sari Puspita,FITK,PAI,2018,3.02,1,146,Skripsi Selesai,11,40,1,0
+2021100874,Fajar Hakim,FST,Biologi,2021,3.81,2,144,Skripsi Selesai,15,42,1,0
+2018100875,Salma Ramadhani,FEBI,Perbankan Syariah,2018,3.18,1,147,Skripsi Selesai,17,46,1,0
+2019100876,Ratna Wibowo,FEBI,Akuntansi Syariah,2019,3.56,1,148,Semhas,19,45,0,0
+2021100877,Faisal Hidayat,FEBI,Akuntansi Syariah,2021,2.27,7,129,Sempro,11,68,0,0
+2019100878,Rendi Fadillah,FST,Kimia,2019,3.4,0,147,Semhas,17,40,1,0
+2018100879,Galih Santoso,FEBI,Perbankan Syariah,2018,3.4,7,122,Sempro,10,68,0,0
+2018100880,Hadi Anggraini,FITK,PAI,2018,3.56,1,145,Semhas,13,41,1,0
+2018100881,Fajar Setiawan,FITK,PGMI,2018,2.43,3,135,Belum,10,69,0,0
+2020100882,Siti Wibowo,FST,Biologi,2020,3.14,0,147,Skripsi Selesai,17,44,1,0
+2021100883,Agus Kusuma,FITK,PGMI,2021,3.91,0,147,Skripsi Selesai,16,41,1,0
+2019100884,Lestari Maulana,FST,Kimia,2019,3.21,2,148,Skripsi Selesai,16,44,1,0
+2019100885,Rendi Maulana,FITK,PAI,2019,3.89,2,144,Skripsi Selesai,11,43,1,0
+2021100886,Faisal Permata,FST,Biologi,2021,3.18,0,148,Semhas,19,46,1,0
+2021100887,Ayu Wijaya,FST,Kimia,2021,3.5,1,146,Skripsi Selesai,11,42,1,0
+2019100888,Hendra Gunawan,FITK,PAI,2019,3.64,1,146,Semhas,12,45,1,0
+2020100889,Bayu Permata,FEBI,Perbankan Syariah,2020,3.22,1,123,Sempro,10,60,0,0
+2020100890,Salma Prasetyo,FST,Sistem Informasi,2020,2.21,3,125,Sempro,5,55,0,0
+2019100891,Rendi Fadillah,FST,Kimia,2019,3.06,2,149,Semhas,17,42,1,0
+2021100892,Agus Syahputra,FST,Kimia,2021,3.6,2,145,Skripsi Selesai,10,46,0,0
+2018100893,Muhammad Prasetyo,FST,Kimia,2018,3.29,2,123,Judul ACC,10,54,0,0
+2021100894,Andi Maharani,FST,Kimia,2021,3.85,1,144,Semhas,16,40,1,0
+2019100895,Budi Setiawan,FITK,PAI,2019,2.77,3,121,Judul ACC,4,59,0,0
+2019100896,Sari Fadillah,FEBI,Perbankan Syariah,2019,3.45,0,149,Skripsi Selesai,17,46,1,0
+2019100897,Amira Saputra,FST,Biologi,2019,3.31,6,126,Sempro,10,61,0,0
+2018100898,Salma Maulana,FEBI,Akuntansi Syariah,2018,3.08,1,147,Skripsi Selesai,12,42,1,0
+2020100899,Dimas Setiawan,FEBI,Perbankan Syariah,2020,3.05,2,144,Skripsi Selesai,15,46,0,0
+2021100900,Amira Susanto,FST,Biologi,2021,3.82,1,148,Semhas,10,41,1,0
+2020100901,Wulan Ramadhan,FITK,PAI,2020,2.77,7,136,Sempro,4,64,0,0
+2018100902,Galih Syahputra,FITK,PAI,2018,3.4,7,122,Judul ACC,5,62,0,0
+2020100903,Mega Ramadhan,FST,Kimia,2020,3.38,7,136,Belum,9,68,0,0
+2020100904,Ilham Pratama,FST,Sistem Informasi,2020,2.46,2,134,Sempro,7,63,1,0
+2019100905,Andi Kurniawan,FEBI,Akuntansi Syariah,2019,2.41,3,134,Belum,10,50,0,0
+2021100906,Eko Wijaya,FST,Kimia,2021,2.87,6,139,Belum,2,61,0,0
+2018100907,Indah Maharani,FITK,PAI,2018,3.26,1,144,Skripsi Selesai,11,41,1,0
+2019100908,Fajar Wibowo,FITK,PGMI,2019,3.03,0,144,Skripsi Selesai,15,45,1,0
+2021100909,Dimas Ramadhan,FITK,PAI,2021,3.47,0,149,Skripsi Selesai,18,47,1,0
+2019100910,Rizki Handayani,FITK,PGMI,2019,3.42,0,149,Semhas,12,44,1,0
+2021100911,Bayu Kusuma,FITK,PAI,2021,3.01,3,136,Sempro,11,71,0,0
+2019100912,Arif Maharani,FST,Biologi,2019,2.99,6,125,Judul ACC,2,55,0,0
+2018100913,Ayu Susanto,FST,Kimia,2018,3.92,2,144,Semhas,14,47,1,0
+2018100914,Indah Permata,FST,Sistem Informasi,2018,3.22,0,146,Skripsi Selesai,13,45,1,0
+2021100915,Dewi Suryadi,FITK,PGMI,2021,3.82,0,149,Semhas,10,41,1,0
+2020100916,Faisal Anggraini,FEBI,Perbankan Syariah,2020,2.65,4,123,Judul ACC,3,59,0,0
+2020100917,Dimas Maulana,FEBI,Perbankan Syariah,2020,3.08,1,142,Sempro,5,54,0,0
+2019100918,Bayu Pratama,FEBI,Akuntansi Syariah,2019,3.05,1,144,Skripsi Selesai,17,41,1,0
+2019100919,Hadi Handayani,FEBI,Akuntansi Syariah,2019,3.44,2,148,Semhas,19,40,0,0
+2020100920,Hendra Anggraini,FEBI,Perbankan Syariah,2020,3.01,6,121,Sempro,11,52,0,0
+2020100921,Ilham Setiawan,FST,Sistem Informasi,2020,2.48,7,127,Belum,7,70,1,0
+2019100922,Muhammad Syahputra,FST,Sistem Informasi,2019,3.99,1,146,Skripsi Selesai,14,41,1,0
+2019100923,Fitri Utami,FITK,PAI,2019,2.49,2,138,Sempro,9,67,0,0
+2019100924,Salma Santoso,FITK,PAI,2019,3.83,1,144,Semhas,15,40,0,0
+2018100925,Rendi Maulana,FST,Biologi,2018,3.07,2,149,Semhas,18,46,1,0
+2021100926,Fajar Gunawan,FST,Sistem Informasi,2021,3.38,1,146,Semhas,13,45,1,0
+2018100927,Aulia Hakim,FITK,PGMI,2018,2.81,1,135,Sempro,3,71,0,0
+2019100928,Amira Saputra,FITK,PGMI,2019,3.32,0,149,Semhas,17,45,1,0
+2020100929,Hadi Wibowo,FEBI,Akuntansi Syariah,2020,2.19,4,121,Judul ACC,4,66,0,0
+2018100930,Lestari Wibowo,FST,Biologi,2018,3.86,1,148,Skripsi Selesai,10,42,1,0
+2018100931,Eko Saputra,FST,Biologi,2018,3.86,2,148,Semhas,15,47,1,0
+2019100932,Nisa Laksono,FITK,PAI,2019,3.77,1,146,Skripsi Selesai,10,40,1,0
+2020100933,Nur Anggraini,FITK,PAI,2020,2.3,7,131,Judul ACC,3,62,0,0
+2018100934,Zahra Wibowo,FITK,PAI,2018,3.54,2,146,Semhas,11,41,1,0
+2019100935,Rizki Santoso,FEBI,Akuntansi Syariah,2019,3.5,1,149,Skripsi Selesai,18,43,1,0
+2018100936,Muhammad Susanto,FITK,PAI,2018,3.55,1,146,Semhas,11,45,1,0
+2018100937,Dian Maulana,FITK,PAI,2018,3.95,0,147,Semhas,19,40,1,0
+2020100938,Aulia Hidayat,FITK,PGMI,2020,3.28,3,144,Judul ACC,6,50,0,0
+2020100939,Zahra Saputra,FITK,PAI,2020,2.76,6,142,Sempro,11,51,0,0
+2020100940,Faisal Puspita,FEBI,Perbankan Syariah,2020,2.95,1,128,Judul ACC,10,71,0,0
+2020100941,Agus Nugroho,FITK,PAI,2020,2.94,2,130,Judul ACC,8,57,0,0
+2018100942,Ilham Anggraini,FEBI,Akuntansi Syariah,2018,3.67,1,145,Skripsi Selesai,16,41,1,0
+2019100943,Ahmad Kusuma,FEBI,Perbankan Syariah,2019,2.83,4,136,Judul ACC,2,58,0,0
+2020100944,Muhammad Handayani,FEBI,Akuntansi Syariah,2020,3.3,0,149,Skripsi Selesai,10,47,1,0
+2019100945,Siti Santoso,FST,Kimia,2019,3.47,2,147,Semhas,11,46,0,0
+2018100946,Zahra Maharani,FITK,PGMI,2018,3.68,1,145,Skripsi Selesai,10,42,1,0
+2019100947,Faisal Nugroho,FEBI,Perbankan Syariah,2019,2.54,5,125,Belum,10,61,0,0
+2021100948,Ilham Handayani,FST,Sistem Informasi,2021,3.3,0,148,Semhas,18,41,1,0
+2021100949,Yoga Santoso,FST,Biologi,2021,3.12,0,147,Semhas,10,40,0,0
+2018100950,Rizki Wibowo,FITK,PGMI,2018,3.58,1,146,Semhas,14,44,1,0
+2019100951,Putri Santoso,FITK,PAI,2019,2.83,5,136,Sempro,3,58,0,0
+2021100952,Budi Saputra,FST,Biologi,2021,3.6,0,144,Skripsi Selesai,10,44,0,0
+2020100953,Indah Santoso,FEBI,Perbankan Syariah,2020,3.5,2,146,Skripsi Selesai,18,44,0,0
+2020100954,Dian Maharani,FST,Kimia,2020,3.22,2,146,Skripsi Selesai,19,43,0,0
+2019100955,Rendi Kusuma,FST,Kimia,2019,3.34,0,145,Semhas,14,42,1,0
+2019100956,Rendi Fadillah,FITK,PGMI,2019,2.83,4,120,Judul ACC,2,51,0,0
+2020100957,Putri Fadillah,FITK,PGMI,2020,3.25,4,123,Judul ACC,6,70,0,0
+2020100958,Zahra Nugroho,FST,Kimia,2020,3.54,0,149,Skripsi Selesai,10,40,0,0
+2018100959,Yoga Anggraini,FST,Kimia,2018,3.67,1,148,Skripsi Selesai,16,43,1,0
+2019100960,Putri Nugroho,FST,Kimia,2019,2.28,1,133,Judul ACC,11,62,0,0
+2020100961,Budi Utami,FST,Sistem Informasi,2020,3.03,2,146,Skripsi Selesai,13,43,0,0
+2018100962,Wulan Gunawan,FEBI,Perbankan Syariah,2018,3.61,1,144,Skripsi Selesai,19,43,1,0
+2018100963,Rizki Setiawan,FITK,PAI,2018,2.38,2,131,Judul ACC,11,69,0,0
+2021100964,Putri Suryadi,FITK,PAI,2021,3.05,1,144,Semhas,16,46,1,0
+2018100965,Arif Wibowo,FST,Sistem Informasi,2018,3.26,4,121,Judul ACC,5,68,0,0
+2020100966,Lestari Ramadhan,FST,Sistem Informasi,2020,2.74,2,123,Sempro,4,50,0,0
+2021100967,Amira Utami,FEBI,Akuntansi Syariah,2021,2.1,4,141,Belum,3,60,1,0
+2021100968,Dimas Wijaya,FEBI,Perbankan Syariah,2021,2.9,3,127,Belum,8,64,0,0
+2020100969,Ratna Suryadi,FEBI,Perbankan Syariah,2020,3.87,2,148,Skripsi Selesai,16,42,1,0
+2018100970,Galih Hakim,FITK,PGMI,2018,3.43,1,148,Skripsi Selesai,16,44,1,0
+2018100971,Laila Ramadhan,FST,Kimia,2018,3.14,1,144,Semhas,19,44,1,0
+2021100972,Wulan Maulana,FST,Biologi,2021,3.56,1,148,Semhas,12,46,1,0
+2019100973,Galih Santoso,FITK,PAI,2019,3.7,1,147,Semhas,16,45,1,0
+2019100974,Fajar Fadillah,FITK,PGMI,2019,3.73,0,146,Skripsi Selesai,12,40,1,0
+2021100975,Dewi Maulana,FST,Sistem Informasi,2021,3.17,1,145,Skripsi Selesai,14,45,1,0
+2018100976,Mega Hidayat,FITK,PAI,2018,3.09,2,131,Sempro,2,58,0,0
+2019100977,Hendra Kurniawan,FITK,PAI,2019,3.33,2,144,Skripsi Selesai,18,41,1,0
+2021100978,Muhammad Handayani,FST,Kimia,2021,3.14,1,148,Semhas,13,47,1,0
+2021100979,Rizki Ramadhani,FST,Sistem Informasi,2021,2.58,5,133,Judul ACC,7,66,0,0
+2018100980,Aulia Laksono,FEBI,Akuntansi Syariah,2018,2.21,6,126,Belum,5,71,0,0
+2020100981,Yoga Hidayat,FITK,PAI,2020,3.72,1,149,Skripsi Selesai,15,43,1,0
+2019100982,Sari Setiawan,FST,Sistem Informasi,2019,2.02,1,138,Belum,3,54,1,0
+2021100983,Rina Ramadhani,FST,Sistem Informasi,2021,3.67,0,149,Semhas,14,40,0,0
+2019100984,Amira Puspita,FST,Kimia,2019,3.48,1,147,Skripsi Selesai,18,43,1,0
+2021100985,Dian Handayani,FITK,PGMI,2021,2.17,2,133,Belum,10,68,0,0
+2019100986,Bayu Nugroho,FST,Sistem Informasi,2019,3.58,2,145,Semhas,18,43,1,0
+2021100987,Galih Maulana,FST,Kimia,2021,2.18,7,127,Sempro,2,69,1,0
+2019100988,Indah Cahyani,FEBI,Perbankan Syariah,2019,3.42,1,147,Semhas,12,42,1,0
+2019100989,Sari Pratama,FEBI,Perbankan Syariah,2019,3.65,1,148,Skripsi Selesai,14,41,1,0
+2020100990,Andi Wibowo,FEBI,Akuntansi Syariah,2020,3.45,2,123,Sempro,2,63,0,0
+2018100991,Putri Syahputra,FITK,PGMI,2018,2.43,3,137,Sempro,6,67,0,0
+2019100992,Sari Susanto,FEBI,Akuntansi Syariah,2019,2.42,1,131,Sempro,9,50,0,0
+2018100993,Ilham Wijaya,FST,Kimia,2018,3.17,0,145,Skripsi Selesai,15,44,1,0
+2020100994,Ilham Suryadi,FST,Kimia,2020,3.85,2,145,Semhas,19,46,1,0
+2021100995,Wulan Syahputra,FEBI,Perbankan Syariah,2021,3.12,2,132,Belum,6,70,0,0
+2021100996,Rina Ramadhani,FST,Sistem Informasi,2021,3.68,1,145,Skripsi Selesai,17,43,1,0
+2021100997,Sari Saputra,FEBI,Akuntansi Syariah,2021,3.75,0,148,Skripsi Selesai,14,42,1,0
+2019100998,Hendra Puspita,FST,Biologi,2019,2.41,6,137,Sempro,11,55,0,0
+2021100999,Zahra Hidayat,FST,Biologi,2021,3.3,2,147,Semhas,14,45,1,0
